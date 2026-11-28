@@ -47,6 +47,10 @@ If something catches your imagination, say hello. You can [write to me](mailto:c
 
 I want these projects to give people an extraordinary perspective on an ordinary universe. The experience begins with curiosity, becomes an experiment, and ends with a clearer pattern or a better question. **Explore → Influence → Discover → Explore Again.** Not every world is meant to be controlled; some are worth watching because they continue without us. [Read the Vers3Dynamics experience philosophy](docs/EXPERIENCE_DESIGN.md).
 
+[![Vers3Dynamics: Make the unseen tangible. Open-source research lab. An etched fly overlays indigo and vermilion discs connected by a waveform.](assets/vers3dynamics-make-the-unseen-tangible.webp)](https://vers3dynamics.com/)
+
+<sub>Campaign illustration inspired by <a href="https://assemblage.rocks/explore">Assemblage</a>: a waveform ties together sound, geometry, and simulated life.</sub>
+
 <!--
 For the curious reader who opened the source:
 
