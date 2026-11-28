@@ -18,7 +18,7 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 [About the toast and the 3D model](assets/zigzag-toast/README.md) · [Pine Gap Boogie archive](assets/pine-gap-boogie/README.md)
 
 <details>
-<summary>A small self-portrait</summary>
+<summary>☿ Mercury</summary>
 
 **5w4** in the [modern Enneagram](https://www.enneagraminstitute.com/type-5/): I want to know how things work, then see what happens when I turn the answer into something you can hear or play with.
 
