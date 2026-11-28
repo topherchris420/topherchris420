@@ -17,6 +17,15 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 [About the toast and the 3D model](assets/zigzag-toast/README.md) · [Pine Gap Boogie archive](assets/pine-gap-boogie/README.md)
 
+<details>
+<summary>A small self-portrait</summary>
+
+**5w4** in the [modern Enneagram](https://www.enneagraminstitute.com/type-5/): I want to know how things work, then see what happens when I turn the answer into something you can hear or play with.
+
+**Mercurial** in [Rodney Collin’s Fourth Way typology](https://tonylutz.net/index.php/e-books/toci): an archetype for the way I carry ideas between fields. Sound becomes geometry, geometry becomes an instrument, and the instrument gives me a new question. Gurdjieff’s own enneagram was a map of processes; I take both labels here as metaphors.
+
+</details>
+
 I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
 
 If you feel like exploring, you can [visit my portfolio, Vanta](https://mitpress.vercel.app/), [walk around my interactive studio](https://mitpress.vercel.app/studio), [listen to my music](https://chriswoodyard.bandcamp.com/), [watch a simulated life unfold](https://lop-nur-twin.vercel.app/live), or [play with a sound-and-biosignal experiment](https://topherchris420.github.io/circle/workbench.html). There's no right order.
