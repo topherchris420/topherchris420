@@ -20,6 +20,19 @@ def webp_chunks(path):
     assert pos == len(content)
 
 
+def embedded_images(content):
+    length, kind = struct.unpack_from("<I4s", content, 12)
+    assert kind == b"JSON"
+    doc = json.loads(content[20:20 + length])
+    binary = 28 + length
+    images = {}
+    for image in doc["images"]:
+        view = doc["bufferViews"][image["bufferView"]]
+        start = binary + view.get("byteOffset", 0)
+        images[image.get("name")] = content[start:start + view["byteLength"]]
+    return images
+
+
 class ZigzagToastTest(unittest.TestCase):
     def test_profile_has_reduced_motion_and_keeps_archive(self):
         readme = (ROOT / "README.md").read_text()
@@ -54,3 +67,20 @@ class ZigzagToastTest(unittest.TestCase):
             input_accessor = doc["accessors"][clip["samplers"][tracks[node, path]]["input"]]
             self.assertGreaterEqual(input_accessor["count"], 30)
             self.assertAlmostEqual(input_accessor["max"][0] - input_accessor["min"][0], 4.25, places=2)
+
+
+    def test_period_wardrobe_does_not_replace_the_portrait(self):
+        original = ROOT / "assets" / "pine-gap-boogie" / "pine-gap-boogie.glb"
+        dressed = ASSETS / "zigzag-toast.glb"
+        original_images = embedded_images(original.read_bytes())
+        dressed_images = embedded_images(dressed.read_bytes())
+        for name in ["chrisw_head", "chrisw_lens"]:
+            self.assertEqual(dressed_images[name], original_images[name])
+        self.assertIn("Tobacco wool and ivory poplin", dressed_images)
+        self.assertNotIn("chrisw_body", dressed_images)
+        content = dressed.read_bytes()
+        length, = struct.unpack_from("<I", content, 12)
+        doc = json.loads(content[20:20 + length])
+        names = {node.get("name") for node in doc["nodes"]}
+        self.assertIn("Open ivory collar and tweed lapels", names)
+        self.assertNotIn("Dinner table", names)
