@@ -6,6 +6,12 @@ Some days my work starts in a sketchbook or recording studio. Other days it star
 
 I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
 
+## Start here
+
+- **[Enter Vanta](https://mitpress.vercel.app/studio)** to walk through my studio and play with sound.
+- **[Watch ECHO](https://lop-nur-twin.vercel.app/live)** to observe a simulated fly in a world that keeps running between visits.
+- **[Replay CIRCLE](https://topherchris420.github.io/circle/workbench.html)** to hear a recorded simulation turn a pulse signal into sound.
+
 <a href="assets/zigzag-toast/README.md">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/zigzag-toast/still.webp">
@@ -28,7 +34,7 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
 
-If you feel like exploring, you can [visit my portfolio, Vanta](https://mitpress.vercel.app/), [walk around my interactive studio](https://mitpress.vercel.app/studio), [listen to my music](https://chriswoodyard.bandcamp.com/), [watch a simulated life unfold](https://lop-nur-twin.vercel.app/live), or [play with a sound-and-biosignal experiment](https://topherchris420.github.io/circle/workbench.html). There's no right order.
+[See the whole portfolio](https://mitpress.vercel.app/) · [Listen to Indigo People](https://chriswoodyard.bandcamp.com/)
 
 I built HumanTouch for anyone who’s asked AI to clean up a paragraph and got back something that no longer sounded like them. [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315) or [open the standalone studio](https://huggingface.co/spaces/ciaochris/HumanTouch).
 
@@ -60,6 +66,17 @@ I've always found it strange that we spend our lives trying to understand the un
 ---
 
 ## Choose a door
+
+### Six projects to explore
+
+| Project | What you can do |
+| --- | --- |
+| [Vanta](https://github.com/topherchris420/vanta) | My portfolio, virtual studio, and sound instruments. |
+| [Lop Nur Twin](https://github.com/topherchris420/lop-nur-twin) | Persistent simulated worlds and the records that show how they continue between visits. |
+| [CIRCLE](https://github.com/topherchris420/circle) | A biosignal research workbench with recorded replays and inspectable decisions. |
+| [Dynamic Resonance Rooting](https://github.com/topherchris420/dynamic-resonance-rooting) | [Analyze a sample signal](https://dynamic-resonance-rooting.vercel.app/) and inspect the analysis window. |
+| [Pine Gap](https://github.com/topherchris420/satellite-vision-scape) | [Drive a fictional world](https://geotwn.vercel.app/) built with public map data. |
+| [Project Ascent](https://github.com/topherchris420/project-ascent) | [Explore a property estimate](https://project-ascent-theta.vercel.app/) and see what supports it. |
 
 <details>
 <summary><strong>Explore the wider collection of projects</strong></summary>
