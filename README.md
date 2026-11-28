@@ -9,7 +9,7 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 <a href="assets/zigzag-toast/README.md">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/zigzag-toast/still.webp">
-    <img src="assets/zigzag-toast/zigzag-toast.webp" width="720" alt="My 3D avatar raises a small glass, gives a nod, and lowers it.">
+    <img src="assets/zigzag-toast/zigzag-toast.webp" width="720" alt="My 3D avatar in a dark wool jacket raises a glass at a crowded Paris supper table, gives a nod, and lowers it.">
   </picture>
 </a>
 
