@@ -38,10 +38,11 @@ The 10 November 2026 review added R.A.I.N. ATLAS, refreshed Lop Nur Twin's publi
 ## The front page
 
 1. **Introduce the person.** Lead with a few warm first-person paragraphs about Christopher's art, music, curiosity, and independent research. Keep the title accessible in plain text, not just an image.
-2. **Offer a handful of real experiences.** Link directly to Vanta, the studio, Indigo People, the simulated fly viewer, and the CIRCLE workbench. Keep the invitation informal and honest about what is simulated.
+2. **Offer a handful of real experiences.** Link directly to Vanta, the studio, Indigo People, the simulated fly viewer, and the CIRCLE workbench. Keep the invitation informal and honest about what is simulated. Under *Start here*, a row of real captures (the studio, ECHO, the CIRCLE workbench) links to the same three experiences; the text links below it must still work without the images. In *Six projects to explore*, the project name links to the source and a bold, verb-first link opens something to try.
 3. **Preserve the research standards.** The generated project-atlas block and ledger top-rung summary remain on the front page in optional expandable sections because the automated checks depend on their current content.
 4. **Keep the richer edition available.** `docs/profile-longform.md` preserves the previous illustrated introduction, including the cabinet banner, pinned GIFs and screenshots, detailed evidence examples, and dated claims. The original recordings remain reachable without dominating a first visit.
 5. **Link into the wider collection.** Keep the complete atlas, illustrated exhibition, evidence ledger, collaboration address, and the artist's work one click away.
+6. **End with an invitation.** *Say hello* gathers the collaboration address, an issue link for broken links or overstated claims, the Ko-fi link from `.github/FUNDING.yml`, and the long-form tour, and closes with the closing quotation.
 
 ## The full exhibition
 
@@ -97,7 +98,7 @@ The exhibition is curated; the atlas is complete. A new public repository goes i
 
 **Real captures only.** Use a project's own committed screenshots or recordings, pinned to a 40-digit commit, or a capture of its live public site taken for this profile and stored in `assets/captures/` as WebP (≤ 400 KB; the check enforces it). Each caption says what the image shows and its scope; captures of live sites carry their date. Never use design mockups, generated "screenshots", AI-generated people, or third-party photographs of real sites. Credit basemap imagery (Mannahatta's Esri/Maxar basemap).
 
-The current captures were taken on 21 October 2026 with headless Chromium at 1440 px and resized to 1200 px:
+The current captures were taken with headless Chromium at 1440 px and resized to 1200 px, on 21 October 2026 unless the table says otherwise:
 
 | File | Source | Shows |
 | --- | --- | --- |
@@ -111,6 +112,7 @@ The current captures were taken on 21 October 2026 with headless Chromium at 144
 | `waveform-workstation.webp` | waveform-teleportation.vercel.app | The workstation's opening screen |
 | `nocturne-restoration-brief.webp` | `examples/restoration/report.html` at `90a98878`, opened offline | Its report on an invented district |
 | `qnp-evidence-explorer.webp` | `docs/assets/evidence-explorer.png` at `192a8a03`, cropped | The ibm_fez pilot in the offline explorer |
+| `circle-workbench.webp` | topherchris420.github.io/circle/workbench.html, 2 December 2026, 1440 × 810 | The recorded simulated session paused at 02:10 of 06:00 at 8× speed |
 
 Pinned media from other repositories:
 
