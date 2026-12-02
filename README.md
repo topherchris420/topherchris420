@@ -8,9 +8,19 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 ## Start here
 
+Three experiences that open in your browser, with nothing to install. Pick one; there's no right order.
+
+<p align="center">
+  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/docs/screenshots/studio/archive.jpg" width="32%" alt="Vanta's virtual studio: a luminous circular resonance installation in a warm room. A simulation, not physical hardware. Enter the studio."></a>
+  <a href="https://lop-nur-twin.vercel.app/live"><img src="https://raw.githubusercontent.com/topherchris420/lop-nur-twin/92ee8a675f45d0fff0c8875a726370516c50010f/docs/media/readme/gallery/live-fly.jpg" width="32%" alt="ECHO, a simulated fly, on a rooftop in a model of Bethesda beside the log of its recent decisions. Watch ECHO live."></a>
+  <a href="https://topherchris420.github.io/circle/workbench.html"><img src="assets/captures/circle-workbench.webp" width="32%" alt="The CIRCLE workbench two minutes into a recorded simulated session: heart rate, HRV, respiration and skin-conductance traces beside a panel showing the current state and a passed quality gate. Labelled simulation only. Replay the session."></a>
+</p>
+
 - **[Enter Vanta](https://mitpress.vercel.app/studio)** to walk through my studio and play with sound.
 - **[Watch ECHO](https://lop-nur-twin.vercel.app/live)** to observe a simulated fly in a world that keeps running between visits.
 - **[Replay CIRCLE](https://topherchris420.github.io/circle/workbench.html)** to hear a recorded simulation turn a pulse signal into sound.
+
+<sub>Left to right: a screenshot of Vanta's studio from its repository; ECHO in Bethesda, recorded 10 November 2026; CIRCLE's workbench replaying a simulated session, captured 2 December 2026. All three are simulations.</sub>
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
@@ -34,22 +44,20 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
 
-[See the whole portfolio](https://mitpress.vercel.app/) · [Listen to Indigo People](https://chriswoodyard.bandcamp.com/)
+## Art and music
 
-I built HumanTouch for anyone who’s asked AI to clean up a paragraph and got back something that no longer sounded like them. [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315) or [open the standalone studio](https://huggingface.co/spaces/ciaochris/HumanTouch).
+<p align="center">
+  <a href="https://mitpress.vercel.app/"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/public/work/impasto-head.webp" width="40%" alt="Christopher Woodyard's original impasto portrait painting in bold blue, red, green and yellow strokes. Open the portfolio."></a>
+  <a href="https://chriswoodyard.bandcamp.com/album/green-machine"><img src="https://raw.githubusercontent.com/topherchris420/vanta/7c710012003edba67b9cf702d80c0a9d14d92b07/public/work/green-machine-cover.webp" width="50%" alt="Green Machine album cover artwork by another artist, a leaf-like form in teal, red and acid green. Open the album by Indigo People."></a>
+</p>
 
-If something catches your imagination, say hello. You can [write to me](mailto:christopher@vers3dynamics.com) or explore the [open research and projects](docs/atlas.md).
+<sub>Left: one of my impasto paintings. Right: <i>Green Machine</i>, an album I recorded as Indigo People; its cover was painted by another artist. Images from Vanta, pinned to specific source revisions.</sub>
+
+**[Listen to Indigo People](https://chriswoodyard.bandcamp.com/)** · [Hear 14 seconds of *Green Machine* (MP3)](https://mitpress.vercel.app/work/green-machine-excerpt.mp3) · [See the whole portfolio](https://mitpress.vercel.app/)
 
 *Five notes. One chord.*
 
-<p align="center">
-  <a href="https://mitpress.vercel.app/"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/public/work/impasto-head.webp" width="34%" alt="Christopher Woodyard's original impasto portrait painting in bold blue, red, green and yellow strokes."></a>
-  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/docs/screenshots/studio/archive.jpg" width="62%" alt="Actual Vanta studio screenshot: a luminous circular resonance installation in a warm virtual room; this is a simulation, not physical hardware."></a>
-</p>
-
-<sub>A painting and a simulated instrument, two expressions of the same curiosity. [Explore the interactive studio](https://mitpress.vercel.app/studio). Images from Vanta, pinned to a specific source revision.</sub>
-
-### An invitation to explore
+## An invitation to explore
 
 I want these projects to give people an extraordinary perspective on an ordinary universe. The experience begins with curiosity, becomes an experiment, and ends with a clearer pattern or a better question. **Explore → Influence → Discover → Explore Again.** Not every world is meant to be controlled; some are worth watching because they continue without us. [Read the Vers3Dynamics experience philosophy](docs/EXPERIENCE_DESIGN.md).
 
@@ -69,14 +77,18 @@ I've always found it strange that we spend our lives trying to understand the un
 
 ### Six projects to explore
 
-| Project | What you can do |
+Each project name links to its source. Each bold link opens something you can try.
+
+| Project | Try it |
 | --- | --- |
-| [Vanta](https://github.com/topherchris420/vanta) | My portfolio, virtual studio, and sound instruments. |
-| [Lop Nur Twin](https://github.com/topherchris420/lop-nur-twin) | Persistent simulated worlds and the records that show how they continue between visits. |
-| [CIRCLE](https://github.com/topherchris420/circle) | A biosignal research workbench with recorded replays and inspectable decisions. |
-| [Dynamic Resonance Rooting](https://github.com/topherchris420/dynamic-resonance-rooting) | [Analyze a sample signal](https://dynamic-resonance-rooting.vercel.app/) and inspect the analysis window. |
-| [Pine Gap](https://github.com/topherchris420/satellite-vision-scape) | [Drive a fictional world](https://geotwn.vercel.app/) built with public map data. |
-| [Project Ascent](https://github.com/topherchris420/project-ascent) | [Explore a property estimate](https://project-ascent-theta.vercel.app/) and see what supports it. |
+| [Vanta](https://github.com/topherchris420/vanta) | **[Walk into the studio](https://mitpress.vercel.app/studio)** where my writing, paintings, instruments and music share one room. |
+| [Lop Nur Twin](https://github.com/topherchris420/lop-nur-twin) | **[Watch ECHO](https://lop-nur-twin.vercel.app/live)** in a simulated world that keeps running between visits, or [visit Eva's garden](https://bethesda-garden-viewer.ciao-chris.chatgpt.site/). |
+| [CIRCLE](https://github.com/topherchris420/circle) | **[Replay a simulated session](https://topherchris420.github.io/circle/workbench.html)** and inspect the decision behind each sound. |
+| [Dynamic Resonance Rooting](https://github.com/topherchris420/dynamic-resonance-rooting) | **[Plant a hidden rhythm](https://dynamic-resonance-rooting.vercel.app/)** in the live lab and see whether the analysis finds it. |
+| [Pine Gap](https://github.com/topherchris420/satellite-vision-scape) | **[Drive a fictional world](https://geotwn.vercel.app/)** built with public map data, then watch a scripted driver try the same run. |
+| [Project Ascent](https://github.com/topherchris420/project-ascent) | **[Take apart a home-price estimate](https://project-ascent-theta.vercel.app/)** and see the sales behind it. Not an appraisal. |
+
+**Something practical.** I built HumanTouch for anyone who’s asked AI to clean up a paragraph and got back something that no longer sounded like them. [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315) or [open the standalone studio](https://huggingface.co/spaces/ciaochris/HumanTouch).
 
 <details>
 <summary><strong>Explore the wider collection of projects</strong></summary>
@@ -119,4 +131,14 @@ These are scoped findings, not blanket endorsements of a project. Read the [evid
 
 </details>
 
+## Say hello
+
+If something catches your imagination, tell me what you tried and what surprised you. **[Write to me](mailto:christopher@vers3dynamics.com).**
+
+Found a broken link, a page you couldn't use, or a claim that reads stronger than its evidence? **[Open an issue](https://github.com/topherchris420/topherchris420/issues/new).** The [contribution guide](CONTRIBUTING.md) says what makes a report useful. A disagreement with a published result is useful evidence.
+
+To help keep the work free to explore, [support the lab](https://ko-fi.com/vers3dynamics).
+
 For the longer illustrated introduction, with the original interactive exhibits, artwork, simulations, and recorded experiments, [read the full profile tour](docs/profile-longform.md).
+
+> I create because the alternative is unbearable: a day that occurs and is not noticed occurring.
