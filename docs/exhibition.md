@@ -4,7 +4,7 @@
 
 An illustrated tour of the worlds, instruments, tools, and questions at Vers3Dynamics. Each exhibit keeps its source, recorded failures, and limits close to the experience.
 
-*Exhibit descriptions and evidence were reviewed on 21 October 2026. Captures and recorded results are dated snapshots; each project’s source is the place to check subsequent changes.*
+*The exhibition was reviewed on 21 October 2026. The James and DRR evidence notes were refreshed on 2 December. Captures and recorded results are dated snapshots; each project’s source is the place to check subsequent changes.*
 
 ## Choose a door
 
@@ -161,11 +161,12 @@ A desktop companion that talks to a model running on your own computer, looks at
 <summary><b>Under the hood:</b> the model talks; you hold the keys</summary>
 
 - **What's distinctive.** Its network client can address only a loopback port on your own machine, and it warns you when your model app reports a cloud model. Voice can never approve an action, and a delayed approval expires before it can be used.
-- **What isn't shown yet.** No reviewed click or keystroke has reached a real application in 0.4.0 testing, Windows and macOS installs have not been run by a person, and the downloads are unsigned.
+- **What was tested.** The x64 preview ran under emulation on one physical Windows ARM64 desktop. The assisted rehearsal used disposable session and Team data. A separate preconfigured profile received a local Gemma reply. [Windows rehearsal](https://github.com/topherchris420/james/blob/e53f122c125e0651a184ebf4050fd0cc79331e0b/docs/VALIDATION.md#windows-arm64-desktop-rehearsal-2026-12-01)
+- **Still open.** Unaided onboarding, native x64 Windows, physical macOS and Linux, and a reviewed click or keystroke reaching a real application. The downloads are unsigned.
 - **What failed.** In an earlier session, small models said a simulator finding was real-world evidence, or claimed an authority they did not have. [Session record](https://github.com/topherchris420/james/blob/31cdff1822b2026a916cb582d7be97afc7037d2f/docs/VALIDATION.md#readme-screenshot-session-2026-10-11)
 
 <!-- ledger:james -->
-Evidence ladder: `EXECUTABLE` (desktop preview; recorded Linux-container model sessions and platform CI, not general end-user validation).
+Evidence ladder: `EXECUTABLE` (developer preview with Linux-container model sessions, platform CI and one assisted physical Windows ARM64 rehearsal).
 
 </details>
 
@@ -213,7 +214,7 @@ Turn biological sequences into music, change the rules of interpretation, and in
 *When one signal seems to lead another, is that a real lag or memory in the noise?* Plant a rhythm and a delay, and watch DRR test every direction against surrogate nulls, live in your browser. The [November manuscript](https://github.com/topherchris420/dynamic-resonance-rooting/blob/1b1ab6b7372d3457c5a2760789f60d2def3dc49d/paper/drr-v3/main.pdf) keeps the reconstruction and the three unsupported external tests on the same record.
 
 <!-- ledger:drr -->
-<sub>Evidence: `OBSERVED` (synthetic calibration and v3 reconstruction) · `NOT SUPPORTED` (three preregistered external tests). [Source](https://github.com/topherchris420/dynamic-resonance-rooting)</sub>
+<sub>Evidence: `OBSERVED` (synthetic calibration, v3 reconstruction and synthetic lag comparisons) · `NOT SUPPORTED` (three preregistered external tests). [Phase-linkage and binary transition results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/c5483ce8591760f6a29ae14b2355fa4073635aa2/docs/phase-linkage-comparison.md)</sub>
 
 </td>
 <td width="50%" valign="top">

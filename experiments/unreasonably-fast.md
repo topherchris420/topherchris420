@@ -58,6 +58,8 @@ The first three days fit the [72-hour question](../README.md#how-i-work). The an
 | 0 | 2025-06-14 | [447-line framework module](https://github.com/topherchris420/dynamic-resonance-rooting/commit/1dafd59a953df139faaf79948a2123fef3e6a2c7) and tutorial notebook |
 | 465 | 2026-09-22 | [Claim boundaries and the preregistered QBO comparison](https://github.com/topherchris420/dynamic-resonance-rooting/commit/bebd3512cadd0780d23b465cc1122d1fcf20be5c): **not supported** |
 | 468 | 2026-09-25 | Surrogate calibration; depth made unit- and grid-invariant |
+| 529 | 2026-11-25 | [November manuscript and registered v3 reconstruction](https://github.com/topherchris420/dynamic-resonance-rooting/commit/1b1ab6b7372d3457c5a2760789f60d2def3dc49d) |
+| 536 | 2026-12-02 | [Synthetic lag comparison and separate binary transition control](https://github.com/topherchris420/dynamic-resonance-rooting/blob/c5483ce8591760f6a29ae14b2355fa4073635aa2/docs/phase-linkage-comparison.md) |
 
 - **Compressed.** The operators, a browser port checked for parity with the Python package to 1e-9, benchmark and reproduction scripts.
 - **Not compressed.** Choosing a fair external test, fixing it in advance, and accepting the answer.
@@ -180,6 +182,7 @@ The shortest interval in this record between a first commit and a pre-registered
 | 0 | 2026-10-11 | [Screen capture, voice, reviewed Windows input, read-only Lab context, installer](https://github.com/topherchris420/james/commit/b243e252a7dd8a889a791a16dd696de64eb02a3b) |
 | 0 | 2026-10-11 | [Delayed approvals expire before a resumed dispatch](https://github.com/topherchris420/james/commit/a364945b284ff25f5d7e944b80268ba8afd37f6a) |
 | 1 | 2026-10-12 | [james-loopback](https://github.com/topherchris420/james/commit/2fe074f6ecb6d250a701e1aeb10292cb68f59367): every request confined to a loopback port |
+| 52 | 2026-12-02 | [December 1 assisted Windows ARM64 rehearsal documented](https://github.com/topherchris420/james/blob/e53f122c125e0651a184ebf4050fd0cc79331e0b/docs/VALIDATION.md#windows-arm64-desktop-rehearsal-2026-12-01) |
 | — | open | A reproducible end-to-end session with a real model and one harmless approved action |
 
 - **Compressed.** Supervision contracts and their regression tests, the desktop UI, a dependency-free loopback HTTP client, screen and voice helpers on three operating systems, a Windows installer.
