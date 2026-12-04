@@ -22,7 +22,7 @@ Three experiences that open in your browser, with nothing to install. Pick one; 
 
 <sub>Left to right: a screenshot of Vanta's studio from its repository; ECHO in Bethesda, recorded 10 November 2026; CIRCLE's workbench replaying a simulated session, captured 2 December 2026. All three are simulations.</sub>
 
-**Follow the evidence:** [Replay DRR’s financial holdout](https://github.com/topherchris420/dynamic-resonance-rooting#replay-the-financial-holdout) to see why the forecast claim did not pass, or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis) to see what is documented and what is inferred.
+**Follow the evidence:** [Compare DRR’s two holdouts](https://github.com/topherchris420/dynamic-resonance-rooting#two-holdouts-two-outcomes) to see where it helped and where it didn’t, or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
@@ -129,6 +129,11 @@ I choose the questions and what counts as evidence. My AI research system, R.A.I
 <summary><strong>What does the research evidence say?</strong></summary>
 
 These are scoped findings, not blanket endorsements of a project. Read the [evidence ledger](experiments/README.md) for definitions, methods, and outcomes.
+
+**Dynamic Resonance Rooting (DRR): two holdouts, two outcomes.**
+
+- **Hydraulic valves:** Adding DRR to conventional features raised macro-F1 from **0.7974 to 0.8972** on **497 held-out cycles** across 28 operating configurations and met the study's preset criterion. This was one rig. Acquisition conditions may have contributed to the gain; a stable-only comparison has not been run. [Results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/REPORT.md) · [Replay](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/README.md#run)
+- **BTC and ETH forecasts:** Adding DRR to ridge regression reduced forecast error by about **0.08%** versus ridge alone, below the required **1%** improvement against every baseline. The forecast claim was **not supported**; this is not evidence of a trading edge. [Results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/results/expected/financial_holdout/report.md) · [Replay](https://github.com/topherchris420/dynamic-resonance-rooting#replay-the-financial-holdout)
 
 <!-- ledger:top-rung -->
 **`SUPPORTED`, so far:** Project Ascent's DC house model met its nine preregistered criteria on held-out sales. Quantum Noise Profiler detected no within-sweep drift on one IBM device over two hours.
