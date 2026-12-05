@@ -22,6 +22,8 @@ Three experiences that open in your browser, with nothing to install. Pick one; 
 
 <sub>Left to right: a screenshot of Vanta's studio from its repository; ECHO in Bethesda, recorded 10 November 2026; CIRCLE's workbench replaying a simulated session, captured 2 December 2026. All three are simulations.</sub>
 
+**Try a tool in your browser:** [HumanTouch](https://huggingface.co/spaces/ciaochris/HumanTouch) has a sample edit you can inspect without pasting your own writing. In the [DRR lab](https://dynamic-resonance-rooting.vercel.app/#lab), compare *DRR found* with *Ground truth*, then press **Cut the link** and compare again.
+
 **Follow the evidence:** [Compare DRR’s two holdouts](https://github.com/topherchris420/dynamic-resonance-rooting#two-holdouts-two-outcomes) to see where it helped and where it didn’t, or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
 
 <a href="assets/zigzag-toast/README.md">
