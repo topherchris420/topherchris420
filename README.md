@@ -78,6 +78,20 @@ I've always found it strange that we spend our lives trying to understand the un
 [Browse the project atlas](docs/atlas.md) to see what’s playable, installable, still in research, or archived.
 
 <details>
+<summary><strong>Play The Signal Ledger</strong> · CRRU Lab Atlas</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-ledger/still.webp">
+  <img src="assets/signal-ledger/signal-ledger.gif" width="480" alt="The Signal Ledger: a black-and-white map of twelve Vers3Dynamics projects across sound and perception, human agency, R.A.I.N. Lab, and place and simulation.">
+</picture>
+
+[View the still](assets/signal-ledger/still.webp) · [Browse the project index](docs/atlas.md)
+
+The numbered paths borrow from the [CCRU’s Numogram](https://ccru.net/declab.htm). The projects belong to Vers3Dynamics; the paths are a visual motif, not scientific data.
+
+</details>
+
+<details>
 <summary><strong>More ways to explore</strong></summary>
 
 - **Watch a world:** [Watch ECHO](https://lop-nur-twin.vercel.app/live), [visit Eva's garden](https://bethesda-garden-viewer.ciao-chris.chatgpt.site/), or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
