@@ -82,7 +82,7 @@ I've always found it strange that we spend our lives trying to understand the un
 
 <img src="assets/signal-ledger/signal-ledger.gif" width="480" alt="The Signal Ledger: a black-and-white map of twelve Vers3Dynamics projects across sound and perception, human agency, R.A.I.N. Lab, and place and simulation.">
 
-The numbered paths borrow from the [CCRU’s Numogram](https://ccru.net/declab.htm). The projects belong to Vers3Dynamics; the paths are a visual motif, not scientific data.
+The numbered paths borrow from the [CCRU’s Numogram](https://ccru.net/declab.htm). The moving strips nod to William S. Burroughs and Brion Gysin’s [cut-up collages](https://collections.lacma.org/object/70042). The projects belong to Vers3Dynamics; the paths are a visual motif, not scientific data.
 
 </details>
 
