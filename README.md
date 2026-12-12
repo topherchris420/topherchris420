@@ -6,7 +6,9 @@ Some days my work starts in a sketchbook or recording studio. Other days it star
 
 I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
 
-## Start here
+<a name="start-here"></a>
+
+## Choose a door
 
 Three ways in. All open in your browser.
 
@@ -70,8 +72,6 @@ I've always found it strange that we spend our lives trying to understand the un
 -->
 
 ---
-
-<a name="choose-a-door"></a>
 
 ## The wider collection
 
