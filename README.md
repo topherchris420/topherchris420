@@ -71,6 +71,8 @@ I've always found it strange that we spend our lives trying to understand the un
 
 ---
 
+<a name="choose-a-door"></a>
+
 ## The wider collection
 
 [Browse the project atlas](docs/atlas.md) to see what’s playable, installable, still in research, or archived.
@@ -123,7 +125,7 @@ These are scoped findings, not blanket endorsements of a project. Read the [evid
 
 **`REPRODUCED`, so far:** nothing in the ledger meets its independent-reproduction definition.
 
-*For evidence-ledger review dates and scope, see the [review history](experiments/README.md).*
+*Reviewed 2 December 2026. That partial evidence-ledger review covered James and DRR; see the [review history](experiments/README.md) for scope and dates.*
 
 </details>
 
