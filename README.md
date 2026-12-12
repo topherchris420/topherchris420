@@ -8,23 +8,17 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 ## Start here
 
-Three experiences that open in your browser, with nothing to install. Pick one; there's no right order.
+Three ways in. All open in your browser.
+
+1. **[Enter the studio](https://mitpress.vercel.app/studio).** Walk through Vanta, where my music, paintings, and instruments share one room.
+2. **[Try a tool](https://huggingface.co/spaces/ciaochris/HumanTouch).** See how HumanTouch edits a sample without asking you to paste your own writing.
+3. **[Inspect an experiment](https://lop-nur-twin.vercel.app/film/tour/).** A simulated fly got stuck inside a building. Follow ECHO’s escape and see how the lab tested the repair.
 
 <p align="center">
-  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/docs/screenshots/studio/archive.jpg" width="32%" alt="Vanta's virtual studio: a luminous circular resonance installation in a warm room. A simulation, not physical hardware. Enter the studio."></a>
-  <a href="https://lop-nur-twin.vercel.app/live"><img src="https://raw.githubusercontent.com/topherchris420/lop-nur-twin/92ee8a675f45d0fff0c8875a726370516c50010f/docs/media/readme/gallery/live-fly.jpg" width="32%" alt="ECHO, a simulated fly, on a rooftop in a model of Bethesda beside the log of its recent decisions. Watch ECHO live."></a>
-  <a href="https://topherchris420.github.io/circle/workbench.html"><img src="assets/captures/circle-workbench.webp" width="32%" alt="The CIRCLE workbench two minutes into a recorded simulated session: heart rate, HRV, respiration and skin-conductance traces beside a panel showing the current state and a passed quality gate. Labelled simulation only. Replay the session."></a>
+  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/docs/screenshots/studio/archive.jpg" width="640" alt="Vanta's virtual studio: a luminous circular sound installation in a warm room."></a>
 </p>
 
-- **[Enter Vanta](https://mitpress.vercel.app/studio)** to walk through my studio and play with sound.
-- **[Watch ECHO](https://lop-nur-twin.vercel.app/live)** to observe a simulated fly in a world that keeps running between visits.
-- **[Replay CIRCLE](https://topherchris420.github.io/circle/workbench.html)** to hear a recorded simulation turn a pulse signal into sound.
-
-<sub>Left to right: a screenshot of Vanta's studio from its repository; ECHO in Bethesda, recorded 10 November 2026; CIRCLE's workbench replaying a simulated session, captured 2 December 2026. All three are simulations.</sub>
-
-**Try a tool in your browser:** [HumanTouch](https://huggingface.co/spaces/ciaochris/HumanTouch) has a sample edit you can inspect without pasting your own writing. In the [DRR lab](https://dynamic-resonance-rooting.vercel.app/#lab), compare *DRR found* with *Ground truth*, then press **Cut the link** and compare again.
-
-**Follow the evidence:** [Compare DRR’s two holdouts](https://github.com/topherchris420/dynamic-resonance-rooting#two-holdouts-two-outcomes) to see where it helped and where it didn’t, or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
+<sub>From the Vanta studio simulation.</sub>
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
@@ -77,33 +71,20 @@ I've always found it strange that we spend our lives trying to understand the un
 
 ---
 
-## Choose a door
+## The wider collection
 
-### Six projects to explore
-
-Each project name links to its source. Each bold link opens something you can try.
-
-| Project | Try it |
-| --- | --- |
-| [Vanta](https://github.com/topherchris420/vanta) | **[Walk into the studio](https://mitpress.vercel.app/studio)** where my writing, paintings, instruments and music share one room. |
-| [Lop Nur Twin](https://github.com/topherchris420/lop-nur-twin) | **[Watch ECHO](https://lop-nur-twin.vercel.app/live)** in a simulated world that keeps running between visits, or [visit Eva's garden](https://bethesda-garden-viewer.ciao-chris.chatgpt.site/). |
-| [CIRCLE](https://github.com/topherchris420/circle) | **[Replay a simulated session](https://topherchris420.github.io/circle/workbench.html)** and inspect the decision behind each sound. |
-| [Dynamic Resonance Rooting](https://github.com/topherchris420/dynamic-resonance-rooting) | **[Plant a hidden rhythm](https://dynamic-resonance-rooting.vercel.app/)** in the live lab and see whether the analysis finds it. |
-| [Pine Gap](https://github.com/topherchris420/satellite-vision-scape) | **[Drive a fictional world](https://geotwn.vercel.app/)** built with public map data, then watch a scripted driver try the same run. |
-| [Project Ascent](https://github.com/topherchris420/project-ascent) | **[Take apart a home-price estimate](https://project-ascent-theta.vercel.app/)** and see the sales behind it. Not an appraisal. |
-
-**Something practical.** I built HumanTouch for anyone who’s asked AI to clean up a paragraph and got back something that no longer sounded like them. [Try it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315) or [open the standalone studio](https://huggingface.co/spaces/ciaochris/HumanTouch).
-
-### Try a tool or help test one
-
-- **[James](https://github.com/topherchris420/james)** is a desktop AI companion in developer preview. [Volunteer for independent first-run testing](https://github.com/topherchris420/james/issues/45) on Windows, macOS, or Linux.
-- **[Jasmine’s first workflow](https://jasmine-six-phi.vercel.app/first-workflow.html)** is a recorded walkthrough of how a brief becomes a reviewable workflow. No account or model setup needed.
-- **[R.A.I.N. Lab showcase](https://rainlabteam.vercel.app/)** is the browser exhibition for the lab’s research. [`james_library`](https://github.com/topherchris420/james_library) is the archived original lab runtime, not the James desktop app.
+[Browse the project atlas](docs/atlas.md) to see what’s playable, installable, still in research, or archived.
 
 <details>
-<summary><strong>Explore the wider collection of projects</strong></summary>
+<summary><strong>More ways to explore</strong></summary>
 
-The [illustrated exhibition](docs/exhibition.md) is a guided tour. The [complete atlas](docs/atlas.md) shows what’s playable, installable, or still a prototype. The [archive and upstream forks](docs/atlas.md#the-archive) are listed separately from current projects, with attribution where applicable.
+- **Watch a world:** [Watch ECHO](https://lop-nur-twin.vercel.app/live), [visit Eva's garden](https://bethesda-garden-viewer.ciao-chris.chatgpt.site/), or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
+- **Try an experiment:** [Replay a simulated CIRCLE session](https://topherchris420.github.io/circle/workbench.html) and inspect the decision behind each sound. In the [DRR lab](https://dynamic-resonance-rooting.vercel.app/#lab), compare *DRR found* with *Ground truth*, then press **Cut the link** and compare again.
+- **Make a decision:** [Drive through fictional Pine Gap](https://geotwn.vercel.app/), [take apart a home-price estimate in Project Ascent](https://project-ascent-theta.vercel.app/) (not an appraisal), or [take Mannahatta’s Flushing field brief to a site visit](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/flushing-field-brief.pdf).
+- **Try a tool or help test one:** [Use HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315), [watch Jasmine’s recorded first workflow](https://jasmine-six-phi.vercel.app/first-workflow.html), or [volunteer to test the James desktop preview](https://github.com/topherchris420/james/issues/45).
+- **Visit the lab:** The [R.A.I.N. Lab showcase](https://rainlabteam.vercel.app/) is the browser exhibition for the research. [`james_library`](https://github.com/topherchris420/james_library) is the archived original lab runtime, not the James desktop app.
+
+The [illustrated exhibition](docs/exhibition.md) is a guided tour. The [archive and upstream forks](docs/atlas.md#the-archive) are listed separately, with attribution where applicable.
 
 <!-- atlas:begin -->
 <!-- Generated by tools/build_atlas.py from docs/atlas.json. -->
@@ -134,7 +115,7 @@ These are scoped findings, not blanket endorsements of a project. Read the [evid
 
 **Dynamic Resonance Rooting (DRR): two holdouts, two outcomes.**
 
-- **Hydraulic valves:** Adding DRR to conventional features raised macro-F1 from **0.7974 to 0.8972** on **497 held-out cycles** across 28 operating configurations and met the study's preset criterion. This was one rig. Acquisition conditions may have contributed to the gain; a stable-only comparison has not been run. [Results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/REPORT.md) · [Replay](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/README.md#run)
+- **Hydraulic valves:** Adding DRR to conventional features raised macro-F1 from **0.7974 to 0.8972** in the original test (497 held-out cycles, one rig). A [retrospective stable-only analysis](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_stable/README.md) also found an improvement over the original conventional baseline. But in the [controlled follow-up](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_depth_controls/README.md), a stronger spectral baseline scored **0.9892** versus **0.9713** for resonance depth with matched feature counts and candidate budgets. The paired 95% interval for the difference touched zero. These analyses reused data from the same rig and do not establish a unique advantage or independent replication. [Original results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/REPORT.md) · [Replay](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/experiments/hydraulic_holdout/README.md#run)
 - **BTC and ETH forecasts:** Adding DRR to ridge regression reduced forecast error by about **0.08%** versus ridge alone, below the required **1%** improvement against every baseline. The forecast claim was **not supported**; this is not evidence of a trading edge. [Results](https://github.com/topherchris420/dynamic-resonance-rooting/blob/main/results/expected/financial_holdout/report.md) · [Replay](https://github.com/topherchris420/dynamic-resonance-rooting#replay-the-financial-holdout)
 
 <!-- ledger:top-rung -->
@@ -142,7 +123,7 @@ These are scoped findings, not blanket endorsements of a project. Read the [evid
 
 **`REPRODUCED`, so far:** nothing in the ledger meets its independent-reproduction definition.
 
-*Reviewed 10 November 2026. The partial review covered ATLAS and Lop Nur Twin. The two supported results retain their 21 October review.*
+*For evidence-ledger review dates and scope, see the [review history](experiments/README.md).*
 
 </details>
 
