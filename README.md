@@ -10,17 +10,24 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 ## Choose a door
 
-Three ways in. All open in your browser.
+Three ways in. Each one opens in your browser, with nothing to install.
 
-1. **[Enter the studio](https://mitpress.vercel.app/studio).** Walk through Vanta, where my music, paintings, and instruments share one room.
-2. **[Try a tool](https://huggingface.co/spaces/ciaochris/HumanTouch).** See how HumanTouch edits a sample without asking you to paste your own writing.
-3. **[Inspect an experiment](https://lop-nur-twin.vercel.app/film/tour/).** A simulated fly got stuck inside a building. Follow ECHO’s escape and see how the lab tested the repair.
+1. **[Enter the studio](https://mitpress.vercel.app/studio).** Walk through Vanta, where my music, paintings, and instruments share one room. Tap the mobile above the desk, or press **1** to **5**, to play its five notes.
+2. **[Try a tool](https://huggingface.co/spaces/ciaochris/HumanTouch).** See how HumanTouch edits a sample without asking you to paste your own writing. The sample edit runs no model.
+3. **[Inspect an experiment](https://lop-nur-twin.vercel.app/film/tour/).** A simulated fly spent nearly three days stuck inside a wall. A two-minute film follows ECHO’s escape and shows how the lab tested the repair.
 
 <p align="center">
-  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/a31046f7f7d26bb5505cf18d5b3720862326f716/docs/screenshots/studio/archive.jpg" width="640" alt="Vanta's virtual studio: a luminous circular sound installation in a warm room."></a>
+  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/7d133db4a48d244baa6182a6f499d17a557cbbd4/public/studio/opening.webp" width="720" alt="Inside Vanta's virtual studio: my avatar reads a green book beside a desk whose monitor shows a waveform. A five-piece enamel mobile hangs above, wave drawings glow on the walls, and the Archive's dark ring shines at the window. Enter the studio."></a>
 </p>
 
-<sub>From the Vanta studio simulation.</sub>
+<sub><b>1 · The studio.</b> The Hall as the studio opens, with Chrisw, my avatar, beneath the five-note mobile. From Vanta's repository, 13 December 2026.</sub>
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/ciaochris/HumanTouch"><img src="assets/captures/humantouch-studio.webp" width="48%" alt="HumanTouch's writing studio: the headline 'Edited. Still yours.', a hesitant sentence struck through and replaced by a more certain one, and a Rewrite tab offering a sample edit. Try HumanTouch."></a>
+  <a href="https://lop-nur-twin.vercel.app/film/tour/"><img src="assets/captures/echo-film-tour.webp" width="48%" alt="Opening frame of the film The World Kept the Record: a fly on a sunlit brick windowsill. Watch the film."></a>
+</p>
+
+<sub><b>2 · The tool.</b> HumanTouch's opening screen. <b>3 · The experiment.</b> The opening frame of <i>The World Kept the Record</i>, a 2 min 13 s tour of the simulated worlds. Both captured from the live sites on 14 December 2026.</sub>
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
