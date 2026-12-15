@@ -114,6 +114,7 @@ The current captures were taken with headless Chromium at 1440 px and resized to
 | `qnp-evidence-explorer.webp` | `docs/assets/evidence-explorer.png` at `192a8a03`, cropped | The ibm_fez pilot in the offline explorer |
 | `circle-workbench.webp` | topherchris420.github.io/circle/workbench.html, 2 December 2026, 1440 × 810 | The recorded simulated session paused at 02:10 of 06:00 at 8× speed |
 | `humantouch-studio.webp` | huggingface.co/spaces/ciaochris/HumanTouch (the Space's app), 14 December 2026, 1440 × 900, cropped | The opening screen and the Rewrite tab before any edit |
+| `vanta-studio-phone.webp` | Vanta's `public/studio/opening-phone.webp` at `7d133db4`, cropped from 390 × 844 to its top 390 × 585 | The studio's phone framing, served on the front page at 600 px and narrower |
 | `echo-film-tour.webp` | lop-nur-twin.vercel.app/film/tour/, 14 December 2026, 1440 × 900, cropped to the player | The opening frame of *The World Kept the Record* |
 
 Pinned media from other repositories:
@@ -127,7 +128,7 @@ Pinned media from other repositories:
 | Project Ascent | `evidence/ascent-studio-preview.png`, the fictional sample home | `698e8fe8a345bf9a5522a0d8031a230775c14182` |
 | Jasmine | `docs/images/test-real-model.png`, a small local model answering from a PDF | `b66dcbdca5df8b61a1b04993910663ac24a92df3` |
 | CIRCLE | `diagrams/circle-3d-animation.gif` (concept render) and `diagrams/physiology-polygraph.png` (simulated physiology) | `774ddf8750dbe03fd207403d1b4bc428816f3967` |
-| Vanta | `public/studio/opening.webp` and `public/studio/opening-phone.webp`, the view the walkable studio opens on, in its desktop and phone framings (the phone one is served at 600 px and narrower) (it replaced `docs/screenshots/studio/archive.jpg` on the front page on 14 December 2026) | `7d133db4a48d244baa6182a6f499d17a557cbbd4` |
+| Vanta | `public/studio/opening.webp`, the view the walkable studio opens on, and `public/studio/opening-phone.webp`, its phone framing, which `assets/captures/vanta-studio-phone.webp` crops (it replaced `docs/screenshots/studio/archive.jpg` on the front page on 14 December 2026) | `7d133db4a48d244baa6182a6f499d17a557cbbd4` |
 | Vanta | `public/work/impasto-head.webp`, Christopher's painting | `120c6c4d36356fc7a7b5ffa3fc8729d1ecc0b069` |
 | Vanta | `public/work/green-machine-cover.webp` and `public/work/pine-gap-agent-run.webp`, the album cover and still used on small screens and with reduced motion | `7c710012003edba67b9cf702d80c0a9d14d92b07` |
 | Lop Nur Twin | `docs/media/readme/gallery/live-fly.jpg` (ECHO) and `garden.jpg` (Eva), recorded 10 November 2026 | `92ee8a675f45d0fff0c8875a726370516c50010f` |
