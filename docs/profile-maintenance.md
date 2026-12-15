@@ -127,7 +127,7 @@ Pinned media from other repositories:
 | Project Ascent | `evidence/ascent-studio-preview.png`, the fictional sample home | `698e8fe8a345bf9a5522a0d8031a230775c14182` |
 | Jasmine | `docs/images/test-real-model.png`, a small local model answering from a PDF | `b66dcbdca5df8b61a1b04993910663ac24a92df3` |
 | CIRCLE | `diagrams/circle-3d-animation.gif` (concept render) and `diagrams/physiology-polygraph.png` (simulated physiology) | `774ddf8750dbe03fd207403d1b4bc428816f3967` |
-| Vanta | `public/studio/opening.webp`, the view the walkable studio opens on (it replaced `docs/screenshots/studio/archive.jpg` on the front page on 14 December 2026) | `7d133db4a48d244baa6182a6f499d17a557cbbd4` |
+| Vanta | `public/studio/opening.webp` and `public/studio/opening-phone.webp`, the view the walkable studio opens on, in its desktop and phone framings (the phone one is served at 600 px and narrower) (it replaced `docs/screenshots/studio/archive.jpg` on the front page on 14 December 2026) | `7d133db4a48d244baa6182a6f499d17a557cbbd4` |
 | Vanta | `public/work/impasto-head.webp`, Christopher's painting | `120c6c4d36356fc7a7b5ffa3fc8729d1ecc0b069` |
 | Vanta | `public/work/green-machine-cover.webp` and `public/work/pine-gap-agent-run.webp`, the album cover and still used on small screens and with reduced motion | `7c710012003edba67b9cf702d80c0a9d14d92b07` |
 | Lop Nur Twin | `docs/media/readme/gallery/live-fly.jpg` (ECHO) and `garden.jpg` (Eva), recorded 10 November 2026 | `92ee8a675f45d0fff0c8875a726370516c50010f` |

@@ -17,7 +17,12 @@ Three ways in. Each one opens in your browser, with nothing to install.
 3. **[Inspect an experiment](https://lop-nur-twin.vercel.app/film/tour/).** A simulated fly spent nearly three days stuck inside a wall. A two-minute film follows ECHO’s escape and shows how the lab tested the repair.
 
 <p align="center">
-  <a href="https://mitpress.vercel.app/studio"><img src="https://raw.githubusercontent.com/topherchris420/vanta/7d133db4a48d244baa6182a6f499d17a557cbbd4/public/studio/opening.webp" width="720" alt="Inside Vanta's virtual studio: my avatar reads a green book beside a desk whose monitor shows a waveform. A five-piece enamel mobile hangs above, wave drawings glow on the walls, and the Archive's dark ring shines at the window. Enter the studio."></a>
+  <a href="https://mitpress.vercel.app/studio">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/topherchris420/vanta/7d133db4a48d244baa6182a6f499d17a557cbbd4/public/studio/opening-phone.webp">
+      <img src="https://raw.githubusercontent.com/topherchris420/vanta/7d133db4a48d244baa6182a6f499d17a557cbbd4/public/studio/opening.webp" width="720" alt="Inside Vanta's virtual studio: my avatar reads a green book beside a desk whose monitor shows a waveform. A five-piece enamel mobile hangs above, wave drawings glow on the walls, and the Archive's dark ring shines at the window. Enter the studio.">
+    </picture>
+  </a>
 </p>
 
 <sub><b>1 · The studio.</b> The Hall as the studio opens, with Chrisw, my avatar, beneath the five-note mobile. From Vanta's repository, 13 December 2026.</sub>
