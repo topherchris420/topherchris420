@@ -6,6 +6,14 @@ Vers3Dynamics invites people to investigate patterns and relationships that ordi
 
 The organizing action loop is **Explore → Influence → Discover → Explore Again**. Influence can mean changing a permitted parameter, choosing a comparison, or bringing a new question to a recorded observation. In persistent worlds and research archives, the visitor may only observe. Agency never requires pretending that a simulation or organism obeys them.
 
+## 0. Why make anything
+
+In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=206b) (206b–e), Diotima tells Socrates that love is not a wish for beauty itself. It is a drive to bring something to birth in beauty's presence. Vers3Dynamics takes that as its first premise. Beauty here is an occasion, not a destination: a resonant pattern, a living rhythm, or a well-made instrument should leave the visitor wanting to make something, not only to keep looking.
+
+What gets made is usually small: a comparison, a chord, a recorded session, a sharper question, a result that failed honestly. It still counts. **An experience is complete when the visitor has brought something into the world, even if that something is a better question.**
+
+This is also why the evidence rules matter. What is born in the presence of beauty has to live outside it, so whatever the visitor makes should survive inspection once the light and sound are off.
+
 ## 1. The fantasy
 
 A visitor imagines themselves becoming a participant in inquiry, not merely a spectator. Sound can become structure, biological signals can become inspectable feedback, artificial organisms can be observed over time, and intelligent research systems can propose questions to test. The fantasy is **access to better questions**, not mastery over hidden forces.
@@ -59,7 +67,7 @@ The visitor's experimentation becomes the narrative.
 | **Action** | Explore, influence when permitted, discover, and continue |
 | **Fantasy (foundation)** | Become an explorer of resonance and gain an extraordinary perspective |
 
-Every proposed feature should answer five questions: What does the visitor imagine doing? Which three actions make it tangible? What changes because of those actions? How does the environment reinforce the role? What story might emerge without being scripted?
+Every proposed feature should answer six questions: What does the visitor imagine doing? Which three actions make it tangible? What changes because of those actions? How does the environment reinforce the role? What story might emerge without being scripted? What might the visitor make here, rather than only admire?
 
 ## Release criteria
 
@@ -69,5 +77,6 @@ Every proposed feature should answer five questions: What does the visitor imagi
 - The same essential investigation remains accessible on mobile, by keyboard, and with sound or motion disabled.
 - The interface makes uncertainty visible and leaves room for negative or inconclusive results.
 - The work preserves each project's actual identity rather than imposing a common cosmetic template.
+- The most beautiful part of the experience is also a place to act: somewhere the visitor can play, compare, or test, not only watch.
 
 **The simulation creates possibility. The interaction creates meaning.**

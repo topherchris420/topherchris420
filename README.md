@@ -56,6 +56,8 @@ Three ways in. Each one opens in your browser, with nothing to install.
 
 I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
 
+In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=206b), Diotima tells Socrates that love isn't a wish to have beauty. It's a drive to bring something to birth in its presence. That's the best account I've found of how I work. When something in the world strikes me as beautiful, a pattern in sand, a birdsong, a result that refuses to behave, I don't want to keep it. I want to answer it with a song, a painting, an instrument, or an experiment. I hope the work leaves you wanting to make something too.
+
 ## Art and music
 
 <p align="center">

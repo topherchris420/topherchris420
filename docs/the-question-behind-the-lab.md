@@ -6,6 +6,8 @@ I've spent much of my life creating things. Music, paintings, poetry, and now sy
 
 Over time, I began to realize that these weren't entirely separate pursuits. In different ways, I was trying to understand the same thing.
 
+They also begin the same way. In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=206b), Diotima tells Socrates that love is not a longing for beauty itself but a drive to give birth in its presence. That's the closest description I know of what happens when something beautiful stops me: a vibration settling into a pattern, the rhythm of a living body, an idea that suddenly fits. I don't want to own it. I want to answer it with something new.
+
 What is consciousness? How does it arise from physical systems? Or is it possible that consciousness is something more fundamental, something we don't yet have the language or instruments to fully understand?
 
 Sometimes I wonder whether the universe is experiencing itself through countless perspectives.
