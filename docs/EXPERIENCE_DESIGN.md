@@ -14,6 +14,15 @@ What gets made is usually small: a comparison, a chord, a recorded session, a sh
 
 This is also why the evidence rules matter. What is born in the presence of beauty has to live outside it, so whatever the visitor makes should survive inspection once the light and sound are off.
 
+
+### The care is in the work
+
+Beauty can get me to the workbench. What happens there is usually ordinary: naming a control, checking a saved file, or writing down the result I wish I had gotten. I want to bring the same care to those things that I bring to composing a piece or painting a face. That's how a larger purpose takes shape in this lab.
+
+- **Make it usable.** In Vanta, a chord print should let someone reopen the notes they chose, not just give them a picture to admire.
+- **Leave the choice with the person.** In HumanTouch, a line the writer asks to keep is part of the work. A smoother rewrite isn't an excuse to change it.
+- **Keep the record honest.** In R.A.I.N. Lab, a failed comparison belongs in the record. Someone else should be able to see what was tested and where it fell short.
+
 ## 1. The fantasy
 
 A visitor imagines themselves becoming a participant in inquiry, not merely a spectator. Sound can become structure, biological signals can become inspectable feedback, artificial organisms can be observed over time, and intelligent research systems can propose questions to test. The fantasy is **access to better questions**, not mastery over hidden forces.
@@ -78,5 +87,6 @@ Every proposed feature should answer six questions: What does the visitor imagin
 - The interface makes uncertainty visible and leaves room for negative or inconclusive results.
 - The work preserves each project's actual identity rather than imposing a common cosmetic template.
 - The most beautiful part of the experience is also a place to act: somewhere the visitor can play, compare, or test, not only watch.
+- Before shipping, verify one small detail someone will rely on: reopen the export, check the line the writer kept, or replay the comparison from its recorded inputs. Say what you could not verify.
 
 **The simulation creates possibility. The interaction creates meaning.**
