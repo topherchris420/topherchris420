@@ -6,6 +6,12 @@ Some days my work starts in a sketchbook or recording studio. Other days it star
 
 I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
 
+## Projects Beyond Art
+
+Art is where many of my projects begin. At Vers3Dynamics I ask what else the work can become: a print you can play again, an editor that leaves your last line alone, or a simulation that lets you check what a single number missed.
+
+[How this shapes the lab →](docs/EXPERIENCE_DESIGN.md#projects-beyond-art)
+
 <a name="start-here"></a>
 
 ## Choose a door
@@ -89,7 +95,7 @@ I've always found it strange that we spend our lives trying to understand the un
 
 ## The wider collection
 
-[Browse the project atlas](docs/atlas.md) to see what’s playable, installable, still in research, or archived.
+[Browse Projects Beyond Art](docs/atlas.md): the full GitHub collection alongside selected work hosted elsewhere. Find something to make, try, or investigate.
 
 <details>
 <summary><strong>Play The Signal Ledger</strong> · CRRU Lab Atlas</summary>
@@ -124,7 +130,7 @@ The [illustrated exhibition](docs/exhibition.md) is a guided tour. The [archive 
 | **[Discover the unusual](docs/exhibition.md#discover-the-unusual)** | Experimental inventions that resist easy categorization. |
 | **[The artist's collection](docs/exhibition.md#one-practice-many-forms)** | Music, painting, writing and the portfolio that holds them. |
 
-[**Browse the complete atlas →**](docs/atlas.md) · 30 current projects · 8 archived experiments and forks
+[**Browse Projects Beyond Art →**](docs/atlas.md) · 30 current projects · 8 archived experiments and forks
 <!-- atlas:end -->
 
 </details>
