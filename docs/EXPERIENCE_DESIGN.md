@@ -23,6 +23,14 @@ Beauty can get me to the workbench. What happens there is usually ordinary: nami
 - **Leave the choice with the person.** In HumanTouch, a line the writer asks to keep is part of the work. A smoother rewrite isn't an excuse to change it.
 - **Keep the record honest.** In R.A.I.N. Lab, a failed comparison belongs in the record. Someone else should be able to see what was tested and where it fell short.
 
+## Projects Beyond Art
+
+A print can also be an instrument. A writing tool can give someone more control over their own words. A simulated world can make a question visible that a summary would miss. I call this **Projects Beyond Art**: carry the way an artist notices things into places where someone can make, learn, or investigate.
+
+The name is a nod to [Projects Outside Art](https://www.getty.edu/news/experiments-in-art-and-technology-eat-pst-art/), the work of Experiments in Art and Technology that took artist–engineer collaboration into places like rooftop gardens and communication centers for children. At Vers3Dynamics, it means I don't have to leave the studio behind when I work on a tool or an experiment. The same care belongs in both places.
+
+I ask two questions before I call a project finished: **What does it let another person do? What can they carry away or check for themselves?** In Vanta, that's an original print that reopens as the notes someone chose. In HumanTouch, it's a draft the writer can revise without surrendering a line they want to keep. In research, it might be a comparison someone else can replay, including one that didn't work. Not every painting or song needs a practical use. This is about what becomes possible when I take that practice into another field.
+
 ## 1. The fantasy
 
 A visitor imagines themselves becoming a participant in inquiry, not merely a spectator. Sound can become structure, biological signals can become inspectable feedback, artificial organisms can be observed over time, and intelligent research systems can propose questions to test. The fantasy is **access to better questions**, not mastery over hidden forces.
@@ -80,6 +88,7 @@ Every proposed feature should answer six questions: What does the visitor imagin
 
 ## Release criteria
 
+- For tools and experiments, name one thing a visitor can do and one thing they can keep, revisit, or verify. Do not promise an output or control the project does not provide.
 - A first-time visitor can identify a meaningful action within the first minute.
 - The action has an observable consequence, or a clearly explained reason it cannot.
 - The visitor can tell measured evidence, derived quantities, mapping choices, simulation, and fiction apart.
