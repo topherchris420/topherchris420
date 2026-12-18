@@ -129,7 +129,7 @@ def readme_block(data: dict) -> str:
     for theme, members in by_theme(data, ("active", "website")):
         anchor = theme.get("exhibition_anchor", theme["id"])
         out.append(f"| **[{theme['title']}](docs/exhibition.md#{anchor})** | {theme['blurb']} |")
-    out += ["", f"[**Browse the complete atlas →**](docs/atlas.md) · {len(current)} current projects · "
+    out += ["", f"[**Browse Projects Beyond Art →**](docs/atlas.md) · {len(current)} current projects · "
             f"{len(older)} archived experiments and forks", END]
     return "\n".join(out)
 
@@ -140,8 +140,10 @@ def readme_block(data: dict) -> str:
 def atlas_doc(data: dict) -> str:
     current = [p for p in data["projects"] if p["status"] in ("active", "website")]
     older = [p for p in data["projects"] if p["status"] in ("archived", "fork")]
+    project_repos = sum(bool(p.get("repo")) for p in data["projects"])
+    profile_repos = sum(e["repo"] == data["owner"] for e in data.get("excluded", []))
     out = [
-        "# The public project atlas",
+        "# Projects Beyond Art",
         "",
         "[← Back to the profile](../README.md) · [Illustrated exhibition](exhibition.md) · [Research map](project-map.md) · [Evidence ledger](../experiments/README.md) · [The archive, read as strata](../experiments/archive.md)",
         "",
@@ -157,8 +159,23 @@ def atlas_doc(data: dict) -> str:
         "| Label | Means |",
         "| --- | --- |",
     ]
+    navigation = [
+        f"**GitHub collection: {project_repos + profile_repos} public repositories** "
+        f"({project_repos} in the tables"
+        + (", plus [this profile and atlas](../README.md)" if profile_repos else "")
+        + "). Selected work hosted elsewhere is listed in addition to that count.",
+        "",
+        "- **Make:** [Work with sound](#hear-the-invisible) or [visit the artist's collection](#the-artists-collection).",
+        "- **Try:** [Play a world](#play-a-world) or [use a tool](#use-something-practical).",
+        "- **Investigate:** [Challenge a system](#challenge-an-intelligent-system), "
+        "[explore a lab](#explore-a-research-lab), or [follow an unusual idea](#discover-the-unusual).",
+        "- **Look back:** [Archived work and upstream forks](#the-archive).",
+        "",
+    ]
     if data.get("coverage_checked"):
-        out[10:10] = [f"Public repository coverage checked **{data['coverage_checked']}**. Descriptions retain the review date above unless an entry records a newer review; this is not a new review of every project.", ""]
+        navigation += [f"Public repository coverage checked **{data['coverage_checked']}**. "
+                       "The project descriptions were not all re-reviewed on that date.", ""]
+    out[10:10] = navigation
     for label, meaning in data["maturity_labels"].items():
         out.append(f"| {label} | {meaning} |")
     out.append("")
