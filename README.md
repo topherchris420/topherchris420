@@ -12,9 +12,9 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 Three ways in. Each one opens in your browser, with nothing to install.
 
-1. **[Enter the studio](https://mitpress.vercel.app/studio).** Walk through Vanta, where my music, paintings, and instruments share one room. Tap the mobile above the desk, or press **1** to **5**, to play its five notes.
+1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Enter the studio, then choose **Play the Chord Press** in the **Index**. Pick two notes and see the print they make together. You can do it in the text studio, with sound off.
 2. **[Try a tool](https://huggingface.co/spaces/ciaochris/HumanTouch).** See how HumanTouch edits a sample without asking you to paste your own writing. The sample edit runs no model.
-3. **[Inspect an experiment](https://lop-nur-twin.vercel.app/film/tour/).** A simulated fly spent nearly three days stuck inside a wall. A two-minute film follows ECHO’s escape and shows how the lab tested the repair.
+3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Find seed **308**. In **Compare**, switch from **Meals** to **Seconds inside** and see what the matching meal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
 
 <p align="center">
   <a href="https://mitpress.vercel.app/studio">
@@ -32,7 +32,7 @@ Three ways in. Each one opens in your browser, with nothing to install.
   <a href="https://lop-nur-twin.vercel.app/film/tour/"><img src="assets/captures/echo-film-tour.webp" width="48%" alt="Opening frame of the film The World Kept the Record: a fly on a sunlit brick windowsill. Watch the film."></a>
 </p>
 
-<sub><b>2 · The tool.</b> HumanTouch's opening screen. <b>3 · The experiment.</b> The opening frame of <i>The World Kept the Record</i>, a 2 min 13 s tour of the simulated worlds. Both captured from the live sites on 14 December 2026.</sub>
+<sub><b>2 · The tool.</b> HumanTouch's opening screen. <b>3 · The film.</b> The opening frame of <i>The World Kept the Record</i>, a 2 min 13 s tour of the simulated worlds. Both captured from the live sites on 14 December 2026.</sub>
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
