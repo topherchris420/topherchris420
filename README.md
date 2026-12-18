@@ -6,6 +6,12 @@ Some days my work starts in a sketchbook or recording studio. Other days it star
 
 I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
 
+## Projects Beyond Art
+
+Art is where many of my projects begin. At Vers3Dynamics I ask what else the work can become: a print you can play again, an editor that leaves your last line alone, or a simulation that lets you check what a single number missed.
+
+[How this shapes the lab →](docs/EXPERIENCE_DESIGN.md#projects-beyond-art)
+
 <a name="start-here"></a>
 
 ## Choose a door
