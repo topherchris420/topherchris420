@@ -95,7 +95,7 @@ I've always found it strange that we spend our lives trying to understand the un
 
 ## The wider collection
 
-[Browse the project atlas](docs/atlas.md) to see what’s playable, installable, still in research, or archived.
+[Browse Projects Beyond Art](docs/atlas.md): the full GitHub collection alongside selected work hosted elsewhere. Find something to make, try, or investigate.
 
 <details>
 <summary><strong>Play The Signal Ledger</strong> · CRRU Lab Atlas</summary>
@@ -130,7 +130,7 @@ The [illustrated exhibition](docs/exhibition.md) is a guided tour. The [archive 
 | **[Discover the unusual](docs/exhibition.md#discover-the-unusual)** | Experimental inventions that resist easy categorization. |
 | **[The artist's collection](docs/exhibition.md#one-practice-many-forms)** | Music, painting, writing and the portfolio that holds them. |
 
-[**Browse the complete atlas →**](docs/atlas.md) · 30 current projects · 8 archived experiments and forks
+[**Browse Projects Beyond Art →**](docs/atlas.md) · 30 current projects · 8 archived experiments and forks
 <!-- atlas:end -->
 
 </details>
