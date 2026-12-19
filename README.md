@@ -97,6 +97,8 @@ I've always found it strange that we spend our lives trying to understand the un
 
 [Browse Projects Beyond Art](docs/atlas.md): the full GitHub collection alongside selected work hosted elsewhere. Find something to make, try, or investigate.
 
+**Follow one result across two instruments.** [Quantum Noise Profiler](https://github.com/topherchris420/quantum-noise-profiler#explore-the-real-hardware-data) made forecasts from an IBM Fez pilot. [TRIAD checked the forecasts](https://github.com/topherchris420/triad/pull/18) and refused to certify them. The measurements came from one device in one session, so this is a record of what the lab learned, not a hardware validation claim.
+
 <details>
 <summary><strong>Play The Signal Ledger</strong> · CRRU Lab Atlas</summary>
 
