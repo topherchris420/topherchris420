@@ -18,9 +18,9 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 Three ways in. Each one opens in your browser, with nothing to install.
 
-1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Enter the studio, then choose **Play the Chord Press** in the **Index**. Pick two notes and see the print they make together. You can do it in the text studio, with sound off.
-2. **[Try a tool](https://huggingface.co/spaces/ciaochris/HumanTouch).** See how HumanTouch edits a sample without asking you to paste your own writing. The sample edit runs no model.
-3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Find seed **308**. In **Compare**, switch from **Meals** to **Seconds inside** and see what the matching meal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
+1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Choose **Play the Chord Press** and pick two notes to see the print they make together. If you’re already inside the studio, find it in **Index → The Hall**. Sound is optional.
+2. **[See a sample edit in HumanTouch](https://huggingface.co/spaces/ciaochris/HumanTouch).** In **01 Rewrite**, open **Try a sample edit**, just above the empty text boxes. Compare the opening and the last line. No typing or model call.
+3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Start at **With all seeds · 87–90 h**. Choose **Meals** under **Compare** and find the **83 → 83** total in row **308**. Switch back to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
 
 <p align="center">
   <a href="https://mitpress.vercel.app/studio">
