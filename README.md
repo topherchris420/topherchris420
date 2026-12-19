@@ -10,7 +10,7 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 Art is where many of my projects begin. At Vers3Dynamics I ask what else the work can become: a print you can play again, an editor that leaves your last line alone, or a simulation that lets you check what a single number missed.
 
-[How this shapes the lab →](docs/EXPERIENCE_DESIGN.md#projects-beyond-art)
+**[Open the interactive Vers3Dynamics Atlas →](https://vers3dynamics-atlas.vercel.app/)** · [How this shapes the lab →](docs/EXPERIENCE_DESIGN.md#projects-beyond-art)
 
 <a name="start-here"></a>
 
