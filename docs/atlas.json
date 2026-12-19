@@ -188,7 +188,13 @@
       "status": "active",
       "maturity": "Live web app",
       "description": "A browser instrument where scratching a virtual record bends a Web Audio synthesizer while waveform, spectrum and geometry react; its Strudel pattern editor does not yet drive the sound.",
-      "do": "Scratch a virtual record and watch the sound bend"
+      "do": "Scratch a virtual record and watch the sound bend",
+      "links": [
+        {
+          "label": "Tribunal simulation benchmark",
+          "url": "https://github.com/topherchris420/quantum-spin-sound/blob/368265422b68382c5a0413b52cf0107693185872/eat-tribunal/bench/RESULTS.md"
+        }
+      ]
     },
     {
       "name": "Dynamic Resonance Rooting",
@@ -209,11 +215,15 @@
       "status": "active",
       "maturity": "Research instrument",
       "description": "A Rust instrument that measures how often the answers a system chooses to give are wrong, and tests when it should refuse to answer at all.",
-      "do": "Score saved predictions, or read eight frozen studies and their failures",
+      "do": "See why it refused to certify the lab’s IBM Fez forecasts",
       "links": [
         {
           "label": "Research arc",
           "url": "https://github.com/topherchris420/triad#the-research-arc-machine-checked"
+        },
+        {
+          "label": "Forecast refusal",
+          "url": "https://github.com/topherchris420/triad/pull/18"
         }
       ]
     },
@@ -225,7 +235,17 @@
       "status": "active",
       "maturity": "Research instrument",
       "description": "A Python instrument that tracks qubit noise with separated provenance and sequential drift tests, and withholds estimates its data cannot support.",
-      "do": "Step through a real IBM qubit pilot, batch by batch"
+      "do": "Step through a real IBM qubit pilot, batch by batch",
+      "links": [
+        {
+          "label": "IBM Fez pilot",
+          "url": "https://github.com/topherchris420/quantum-noise-profiler#explore-the-real-hardware-data"
+        },
+        {
+          "label": "TRIAD’s forecast check",
+          "url": "https://github.com/topherchris420/triad/pull/18"
+        }
+      ]
     },
     {
       "name": "IONS-X Deep Emergence Lab",
@@ -554,5 +574,5 @@
     "vitalsync-wellness",
     "resonance-flow-nexus"
   ],
-  "coverage_checked": "2026-12-18"
+  "coverage_checked": "2026-12-19"
 }
