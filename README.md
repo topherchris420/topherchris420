@@ -18,7 +18,7 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 Three ways in. Each one opens in your browser, with nothing to install.
 
-1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Enter the studio, then choose **Play the Chord Press** in the **Index**. Pick two notes and see the print they make together. You can do it in the text studio, with sound off.
+1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Choose **Play the Chord Press** and pick two notes to see the print they make together. If you’re already inside the studio, find it in **Index → The Hall**. Sound is optional.
 2. **[See a sample edit in HumanTouch](https://huggingface.co/spaces/ciaochris/HumanTouch).** In **01 Rewrite**, open **Try a sample edit**, just above the empty text boxes. Compare the opening and the last line. No typing or model call.
 3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Start at **With all seeds · 87–90 h**. Choose **Meals** under **Compare** and find the **83 → 83** total in row **308**. Switch back to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
 
