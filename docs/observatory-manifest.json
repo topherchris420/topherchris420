@@ -1,7 +1,7 @@
 {
   "schema": "vers3dynamics-observatory-build/v1",
   "inputs": {
-    "docs/atlas.json": "ce81befc50a1ed401146534cc32c59f47344292acb9bc8152f84e9b07a5bf751",
+    "docs/atlas.json": "8bbc9e89964c1a0aae0fe626a244b1a377add753fe91b46d176a80b3dc933aae",
     "experiments/ledger.json": "f515b9aa9d58c31132f27234e2e899663ad156b7b177f87fe0a7f5939f8f5cab",
     "tools/build_observatory.py": "ac7f864e3ff9941bde91f7ce484012dd3e626339240b5c315ea65cd7fc890a59",
     "tools/observatory.html": "310b593e4283d2cb979769bf2ea563df2af4f9074d74b3ed749f0ea6d47cb1aa",
@@ -9,7 +9,7 @@
     "tools/observatory.js": "4ef2bceffe9850c9522513132e0e425fcd0b8366b056c0eb38230f9aa06a4897"
   },
   "outputs": {
-    "docs/observatory.html": "afc2900297e0a00f3401b5c0aa739906af99a91d5baa99029c6539eafa4a8439",
+    "docs/observatory.html": "f6709cc03eba5c0576d9ff87053bef9495b80801e55136df5f0e7580e5c0f1eb",
     "docs/research.md": "1159c70465fae7c0aa2583902f16ea18e6553d66ba1f8651cf1523fe67e79e01"
   }
 }
