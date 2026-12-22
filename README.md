@@ -16,11 +16,13 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 ## Choose a door
 
-Three ways in. Each one opens in your browser, with nothing to install.
+Choose what you came for. You can start in your browser without installing anything.
 
-1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Choose **Play the Chord Press** and pick two notes to see the print they make together. If you’re already inside the studio, find it in **Index → The Hall**. Sound is optional.
-2. **[Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).** Ask it to compare two drafts and flag changes to facts or certainty. No ChatGPT account? [Try the sample edit](https://ciaochris-humantouch.hf.space/?example=story) in the browser, with no model call.
-3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Start at **With all seeds · 87–90 h**. Choose **Meals** under **Compare** and find the **83 → 83** total in row **308**. Switch back to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
+1. **Make something: [Play the Chord Press](https://mitpress.vercel.app/studio).** Pick two notes in Vanta and make a print from the chord. Sound is optional.
+2. **Try a writing tool: [Keep one word in HumanTouch](https://ciaochris-humantouch.hf.space/?example=may).** See how “may” becomes “will,” then decide what stays. No account or model call for the sample. [Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).
+3. **Pilot a tool: [Read Mannahatta’s Kingston field brief](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/kingston-field-brief.pdf).** It puts two parking-lot retrofits side by side under the same storm. If you plan or review stormwater work, [tell me what you’d check on a first site visit](mailto:christopher@vers3dynamics.com?subject=Mannahatta%20field%20brief). It’s for early screening, not a drainage design.
+
+**Want to inspect an experiment?** [Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study). In **With all seeds · 87–90 h**, choose **Meals**, find **83 → 83** in row **308**, then switch to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
 
 <p align="center">
   <a href="https://mitpress.vercel.app/studio">
@@ -139,7 +141,7 @@ The [illustrated exhibition](docs/exhibition.md) is a guided tour. The [archive 
 
 ## How I work
 
-I choose the questions and what counts as evidence. My AI research system, R.A.I.N., helps propose and test ideas, but a working demonstration isn't the same as a scientific finding. The records include the experiments that didn't pass.
+I choose the questions and what counts as evidence. [R.A.I.N. Lab](https://rainlabteam.vercel.app/) is the research wing of Vers3Dynamics. Its AI tools help me propose and test ideas, but a working demonstration isn't the same as a scientific finding. The records include the experiments that didn't pass.
 
 <details>
 <summary><strong>What does the research evidence say?</strong></summary>
