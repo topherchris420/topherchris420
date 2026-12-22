@@ -19,7 +19,7 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 Three ways in. Each one opens in your browser, with nothing to install.
 
 1. **[Make a chord in Vanta](https://mitpress.vercel.app/studio).** Choose **Play the Chord Press** and pick two notes to see the print they make together. If you’re already inside the studio, find it in **Index → The Hall**. Sound is optional.
-2. **[See a sample edit in HumanTouch](https://huggingface.co/spaces/ciaochris/HumanTouch).** In **01 Rewrite**, open **Try a sample edit**, just above the empty text boxes. Compare the opening and the last line. No typing or model call.
+2. **[Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).** Ask it to compare two drafts and flag changes to facts or certainty. No ChatGPT account? [Try the sample edit](https://ciaochris-humantouch.hf.space/?example=story) in the browser, with no model call.
 3. **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** Start at **With all seeds · 87–90 h**. Choose **Meals** under **Compare** and find the **83 → 83** total in row **308**. Switch back to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
 
 <p align="center">

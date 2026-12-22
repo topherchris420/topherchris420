@@ -437,6 +437,10 @@
         {
           "label": "Open in ChatGPT",
           "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315"
+        },
+        {
+          "label": "Try a sample edit",
+          "url": "https://ciaochris-humantouch.hf.space/?example=story"
         }
       ]
     },
