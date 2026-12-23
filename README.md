@@ -16,31 +16,60 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 ## Choose a door
 
-Choose what you came for. You can start in your browser without installing anything.
+Choose what you came for. The first link behind each door opens in your browser, with nothing to install and no account to make. The clips are recordings of the real thing, so you can see what you’d be doing before you click.
 
-1. **Make something: [Play the Chord Press](https://mitpress.vercel.app/studio).** Pick two notes in Vanta and make a print from the chord. Sound is optional.
-2. **Try a writing tool: [Keep one word in HumanTouch](https://ciaochris-humantouch.hf.space/?example=may).** See how “may” becomes “will,” then decide what stays. No account or model call for the sample. [Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).
-3. **Pilot a tool: [Read Mannahatta’s Kingston field brief](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/kingston-field-brief.pdf).** It puts two parking-lot retrofits side by side under the same storm. If you plan or review stormwater work, [tell me what you’d check on a first site visit](mailto:christopher@vers3dynamics.com?subject=Mannahatta%20field%20brief). It’s for early screening, not a drainage design.
+### 1 · Take a drive
 
-**Want to inspect an experiment?** [Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study). In **With all seeds · 87–90 h**, choose **Meals**, find **83 → 83** in row **308**, then switch to **Seconds inside** to see what those equal totals hid. [Watch ECHO’s film](https://lop-nur-twin.vercel.app/film/tour/) for the wider story.
+**[Play Pine Gap](https://geotwn.vercel.app/).** Take the white Mustang out past the domes, or race the run an AI agent recorded. Press `B` to look over the steering wheel.
 
 <p align="center">
-  <a href="https://mitpress.vercel.app/studio">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/captures/vanta-studio-phone.webp">
-      <img src="https://raw.githubusercontent.com/topherchris420/vanta/7d133db4a48d244baa6182a6f499d17a557cbbd4/public/studio/opening.webp" width="720" alt="Inside Vanta's virtual studio: my avatar reads a green book beside a desk whose monitor shows a waveform. A five-piece enamel mobile hangs above, wave drawings glow on the walls, and the Archive's dark ring shines at the window. Enter the studio.">
-    </picture>
-  </a>
+  <a href="https://geotwn.vercel.app/"><img src="assets/motion/pine-gap-mustang.gif" width="720" alt="Gameplay from Pine Gap: a white Mustang convertible speeds down a desert road, seen from behind, then from the driver’s seat over a red steering wheel, then from behind again as it passes a row of white domes at 123 kilometres an hour. Play Pine Gap."></a>
 </p>
 
-<sub><b>1 · The studio.</b> The Hall as the studio opens, with Chrisw, my avatar, beneath the five-note mobile. From Vanta's repository, 13 December 2026.</sub>
+<sub>The game at its own speed. A script pressed the player’s keys. The place is rebuilt from public sources; the story is fiction.</sub>
+
+### 2 · Make something
+
+**[Play the Chord Press](https://mitpress.vercel.app/studio).** Pick two notes in Vanta and make a print from the chord. Sound is optional.
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/ciaochris/HumanTouch"><img src="assets/captures/humantouch-studio.webp" width="48%" alt="HumanTouch's writing studio: the headline 'Edited. Still yours.', a hesitant sentence struck through and replaced by a more certain one, and a Rewrite tab offering a sample edit. Try HumanTouch."></a>
+  <a href="https://mitpress.vercel.app/studio"><img src="assets/motion/chord-press.gif" width="720" alt="Inside Vanta’s virtual studio, where my avatar reads a green book. The pointer chooses Play the Chord Press. A panel of five notes opens beside a framed print on a walnut wall. Three notes are switched off, and a brass pen redraws the print from the two that are left, G3 and C4. Enter the studio."></a>
+</p>
+
+### 3 · Try a writing tool
+
+**[Keep one word in HumanTouch](https://ciaochris-humantouch.hf.space/?example=may).** See how “may” becomes “will,” then decide what stays. No model runs for the sample. [Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).
+
+<p align="center">
+  <a href="https://ciaochris-humantouch.hf.space/?example=may"><img src="assets/motion/humantouch-keep-may.gif" width="720" alt="HumanTouch checks a rewritten note to a customer. It flags that ‘We may reopen in May’ became ‘We will reopen in May’. The pointer chooses Keep original, the word turns back to ‘may’, and the final draft keeps it. Try the sample."></a>
+</p>
+
+### 4 · Pilot a tool
+
+**[Put a storm on a parking lot in Mannahatta](https://phaseroot.vercel.app/).** Compare a rain garden with permeable paving under the same inch of rain, then [read the Kingston field brief](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/kingston-field-brief.pdf) to see what you’d carry to a site. If you plan or review stormwater work, [tell me what you’d check on a first site visit](mailto:christopher@vers3dynamics.com?subject=Mannahatta%20field%20brief). It’s for early screening, not a drainage design.
+
+<p align="center">
+  <a href="https://phaseroot.vercel.app/"><img src="assets/motion/mannahatta-one-storm.gif" width="720" alt="Mannahatta draws a parking lot in Flushing, Queens, over an aerial photograph. As the pointer widens a rain garden from 6 to 12 percent of the lot, the blue square showing runoff shrinks. Switching to permeable paving changes the drawing, the runoff and the cost. Try it on the Queens lot."></a>
+</p>
+
+<sub>Model estimates on a mapped outline. Aerial: <a href="https://creativecommons.org/licenses/by/4.0/">City of New York, 2016, CC BY 4.0</a>. Outline © OpenStreetMap contributors.</sub>
+
+### 5 · Question a result
+
+**[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** In **With all seeds · 87–90 h**, choose **Meals** and find **83 → 83** in row **308**. Both runs ended with the same number of meals. Now switch to **Seconds inside** and see what those equal totals hid.
+
+<p align="center">
+  <a href="https://lop-nur-twin.vercel.app/collision-lab#study"><img src="assets/motion/lop-nur-equal-meals.gif" width="720" alt="A table of twelve matched pairs of simulated flies in Lop Nur Twin. With Meals selected, row 308 shows 83 meals in both runs. With Seconds inside selected, the same row shows 2,744 seconds trapped inside a building in the old run and 0 in the repaired one. Open the comparison."></a>
+</p>
+
+### Or just watch
+
+<p align="center">
+  <a href="https://geotwn.vercel.app/?chapter=san-fierro&mode=proving-ground"><img src="assets/motion/pine-gap-crash.gif" width="48%" alt="A crash test in Pine Gap’s Proving Ground: a red test wagon drives beside a suspension bridge into a chequered wall and catches fire, then a blue wireframe shows how its frame bent. Crash something."></a>
   <a href="https://lop-nur-twin.vercel.app/film/tour/"><img src="assets/captures/echo-film-tour.webp" width="48%" alt="Opening frame of the film The World Kept the Record: a fly on a sunlit brick windowsill. Watch the film."></a>
 </p>
 
-<sub><b>2 · The tool.</b> HumanTouch's opening screen. <b>3 · The film.</b> The opening frame of <i>The World Kept the Record</i>, a 2 min 13 s tour of the simulated worlds. Both captured from the live sites on 14 December 2026.</sub>
+<sub>Left: [a crash test in the Proving Ground](https://geotwn.vercel.app/?chapter=san-fierro&mode=proving-ground), where the frame bends and stays bent. Right: [*The World Kept the Record*](https://lop-nur-twin.vercel.app/film/tour/), a 2 min 13 s film that tours the simulated worlds. The Pine Gap clips are cut from its own recordings, 15 and 23 December 2026. The others were recorded on 23 December 2026: Vanta and Lop Nur Twin from local copies of their source, HumanTouch and Mannahatta on their live sites, each with a pointer added so you can follow along.</sub>
 
 <a href="assets/zigzag-toast/README.md">
   <picture>
@@ -115,7 +144,7 @@ The numbered paths borrow from the [CCRU’s Numogram](https://ccru.net/declab.h
 
 - **Watch a world:** [Watch ECHO](https://lop-nur-twin.vercel.app/live), [visit Eva's garden](https://bethesda-garden-viewer.ciao-chris.chatgpt.site/), or [inspect Lop Nur’s evidence without loading 3D](https://lop-nur-twin.vercel.app/analysis).
 - **Try an experiment:** [Replay a simulated CIRCLE session](https://topherchris420.github.io/circle/workbench.html) and inspect the decision behind each sound. In the [DRR lab](https://dynamic-resonance-rooting.vercel.app/#lab), compare *DRR found* with *Ground truth*, then press **Cut the link** and compare again.
-- **Make a decision:** [Drive through fictional Pine Gap](https://geotwn.vercel.app/), [take apart a home-price estimate in Project Ascent](https://project-ascent-theta.vercel.app/) (not an appraisal), or [take Mannahatta’s Flushing field brief to a site visit](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/flushing-field-brief.pdf).
+- **Make a decision:** [Run Orpheus’s fictional command room](https://parsonscorporation.vercel.app/), [take apart a home-price estimate in Project Ascent](https://project-ascent-theta.vercel.app/) (not an appraisal), or [take Mannahatta’s Flushing field brief to a site visit](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/flushing-field-brief.pdf).
 - **Try a tool or help test one:** [Use HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315), [watch Jasmine’s recorded first workflow](https://jasmine-six-phi.vercel.app/first-workflow.html), or [volunteer to test the James desktop preview](https://github.com/topherchris420/james/issues/45).
 - **Visit the lab:** The [R.A.I.N. Lab showcase](https://rainlabteam.vercel.app/) is the browser exhibition for the research. [`james_library`](https://github.com/topherchris420/james_library) is the archived original lab runtime, not the James desktop app.
 

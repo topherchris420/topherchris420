@@ -37,7 +37,10 @@ Offline checks, always run:
   atlas    docs/atlas.json is valid, and the README's atlas block and
            docs/atlas.md match what tools/build_atlas.py generates from it.
   weight   every raster image in assets/ stays under the size budget, so the
-           page remains quick to load.
+           page remains quick to load. Recordings in assets/motion/ are GIFs,
+           because GitHub gives readers a pause button for those and not for
+           animated WebP; they have a larger budget each, and a cap on what
+           the front page may load altogether.
 
 Optional:
 
@@ -76,6 +79,9 @@ ATLAS = ROOT / "docs" / "atlas.json"
 SCHEMA = "vers3dynamics-ledger/v1"
 TOP_RUNGS = ("SUPPORTED", "REPRODUCED")
 RASTER_BUDGET = 400 * 1024
+MOTION = ASSETS / "motion"
+MOTION_BUDGET = 2 * 1024 * 1024
+FRONT_PAGE_MOTION_BUDGET = 5 * 1024 * 1024
 RASTER_TYPES = (".png", ".jpg", ".jpeg", ".gif", ".webp")
 # Hosts that answer automated requests with a bot challenge; they are checked by hand.
 BOT_WALLED = ("bandcamp.com", "ko-fi.com")
@@ -618,10 +624,20 @@ def check_weight(report: Report) -> None:
     for path in files:
         size = path.stat().st_size
         total += size
-        if size > RASTER_BUDGET:
-            report.fail(rel(path), f"{size // 1024} KB is over the {RASTER_BUDGET // 1024} KB budget for a local image")
+        recording = MOTION in path.parents
+        if recording and path.suffix.lower() != ".gif":
+            report.fail(rel(path), "recordings are GIFs, so that GitHub shows a pause button")
+        budget = MOTION_BUDGET if recording else RASTER_BUDGET
+        if size > budget:
+            report.fail(rel(path), f"{size // 1024} KB is over the {budget // 1024} KB budget for a local image")
     report.count("local images", len(files))
     report.count("local image KB", total // 1024)
+
+    front = FRONT_PAGE.read_text(encoding="utf-8")
+    moving = sum(p.stat().st_size for p in MOTION.glob("*.gif") if rel(p) in front)
+    if moving > FRONT_PAGE_MOTION_BUDGET:
+        report.fail(rel(FRONT_PAGE), f"loads {moving // 1024} KB of recordings; the budget is {FRONT_PAGE_MOTION_BUDGET // 1024} KB")
+    report.count("front-page recording KB", moving // 1024)
 
 
 def fetch_status(url: str) -> int | str:

@@ -4,7 +4,7 @@
 
 An illustrated tour of the worlds, instruments, tools, and questions at Vers3Dynamics. Each exhibit keeps its source, recorded failures, and limits close to the experience.
 
-*The exhibition was reviewed on 21 October 2026. The James and DRR evidence notes were refreshed on 2 December. Captures and recorded results are dated snapshots; each project’s source is the place to check subsequent changes.*
+*The exhibition was reviewed on 21 October 2026. The James and DRR evidence notes were refreshed on 2 December, and the Pine Gap, Mannahatta, GHOSTWHEEL and DNA Music recordings were added on 23 December. Captures and recorded results are dated snapshots; each project’s source is the place to check subsequent changes.*
 
 ## Choose a door
 
@@ -36,6 +36,13 @@ Six ways in. Each door opens onto a room of working projects, from playable worl
 A fictional night shift at a public-source reconstruction of Pine Gap: collect a coffee, drive it across the site without spilling it, decode a numbers station, and tune four terminals before a midnight concert. A person, a scripted policy and an AI agent all reach this world through **the same controls and the same physics**, so the world, not the agent, decides what happened, and every run leaves a trace you can compare. My own music plays on the radio.
 
 <sub>The scripted baseline (no AI model), re-rendered frame by frame and shown at 10× speed; the coffee leg takes 87.5 s. The site is built from published surveys and public imagery, and every gameplay event is invented. [Smaller MP4](https://github.com/topherchris420/satellite-vision-scape/blob/3457607680492edf4e4c9117859429846695f10c/docs/media/agent-drive.mp4).</sub>
+
+<p>
+<a href="https://geotwn.vercel.app/"><img loading="lazy" src="../assets/motion/pine-gap-mustang.gif" width="49%" alt="Daytime gameplay: a white Mustang convertible runs flat out down a desert road past white domes, partly seen from the driver's seat."></a>
+<a href="https://geotwn.vercel.app/?chapter=san-fierro&mode=proving-ground"><img loading="lazy" src="../assets/motion/pine-gap-crash.gif" width="49%" alt="The Proving Ground: a red test wagon hits a chequered wall and catches fire, then a wireframe shows how its frame bent."></a>
+</p>
+
+<sub>Two more ways in. Left: the Mustang, at the game's own speed, with a script pressing the player's keys (recorded 23 December 2026). Right: the Proving Ground's test wagon and Crash Wall; its body is masses and beams, so it stays bent (recorded 15 December 2026).</sub>
 
 `PLAYABLE WORLD` &nbsp;browser, no install · [**Play now →**](https://geotwn.vercel.app/) · [Watch the scripted baseline](https://geotwn.vercel.app/?controller=mock) · [Source](https://github.com/topherchris420/satellite-vision-scape)
 
@@ -93,7 +100,11 @@ Historical evidence ladder, `james_library`: `EXECUTABLE` · `OBSERVED` (seeded 
 
 Three frames of one place: its historical ecology (Manhattan in 1609, land shaped by the Lenape), its present land cover, and a redesign you draw. Hold the storm and the terrain fixed, plant trees or a bioswale, and compare where the modeled water goes. The question, assumptions, drawings and results export together, and reopening a study checks its identities and reruns the comparison.
 
-<sub>Captured from the public app on 21 October 2026: its built-in illustrative example (sample land cover, not a site assessment) after a sealed 50 mm storm. Bright paths show where this model sends water, not where flooding is likely. Basemap imagery © Esri, Maxar, Earthstar Geographics.</sub>
+<a href="https://phaseroot.vercel.app/"><img loading="lazy" src="../assets/motion/mannahatta-one-storm.gif" width="100%" alt="Mannahatta's parking-lot example in Flushing, Queens. Widening a rain garden shrinks the blue square of runoff; switching to permeable paving changes the drawing, the runoff and the cost."></a>
+
+<sub>The app now opens on a smaller version of the same idea: one parking lot, one inch of rain, two retrofits. Recorded on the public site on 23 December 2026. Model estimates on a mapped outline, not a survey or a design. Aerial: City of New York, 2016, CC BY 4.0. Outline © OpenStreetMap contributors.</sub>
+
+<sub>The map above was captured from the public app on 21 October 2026: its built-in illustrative example (sample land cover, not a site assessment) after a sealed 50 mm storm. Bright paths show where this model sends water, not where flooding is likely. Basemap imagery © Esri, Maxar, Earthstar Geographics.</sub>
 
 `LIVE WEB APP · PLANNING ESTIMATES` · [**Explore a place →**](https://phaseroot.vercel.app/) · [Source](https://github.com/topherchris420/cognisync-terrain-weaver)
 
@@ -126,11 +137,11 @@ Evidence ladder: `EXECUTABLE` · `OBSERVED` · `NOT SUPPORTED` (model checks and
 
 **What happens when a car refuses a command?**
 
-<a href="https://ghostwheel-one.vercel.app/"><img loading="lazy" src="../assets/captures/ghostwheel-refusal.webp" width="100%" alt="The GHOSTWHEEL browser simulator: a fictional compact electric car on a top-down test field after a short drive, and a panel reading Safeguard responded as expected, replay of a duplicate sequence, reused an already accepted sequence number."></a>
+<a href="https://ghostwheel-one.vercel.app/"><img loading="lazy" src="../assets/motion/ghostwheel-refusal.gif" width="100%" alt="The GHOSTWHEEL browser simulator: a fictional compact electric car accelerates and turns on a top-down test field, then a replayed command is sent and a panel reads Safeguard responded as expected."></a>
 
 Enter an interactive electric-vehicle security laboratory and investigate the decisions between an instruction and a simulated physical response. Drive one of three fictional cars, inject one of nine synthetic faults (a replayed command, a stale one, an invalid identity, competing pedals) and watch a command gateway accept or refuse it, request a virtual safe state, and write the event into a hash-chained record you can replay.
 
-<sub>Captured from the public simulator on 21 October 2026: after a short drive, a replayed steering command is refused because it reused an already accepted sequence number. Fictional vehicles and synthetic frames; no real car, CAN device or OBD port is connected.</sub>
+<sub>Recorded from a local build of the public source on 23 December 2026: after a short drive, a replayed steering command is refused because it reused an already accepted sequence number. Fictional vehicles and synthetic frames; no real car, CAN device or OBD port is connected.</sub>
 
 `LIVE WEB APP · SIMULATION ONLY` · [**Take the wheel →**](https://ghostwheel-one.vercel.app/) · [Source](https://github.com/topherchris420/ghostwheel)
 
@@ -186,11 +197,11 @@ Evidence ladder: `EXECUTABLE` (developer preview with Linux-container model sess
 
 **What does a strand of DNA sound like?**
 
-<a href="https://arpa-h.vercel.app/"><img loading="lazy" src="../assets/captures/dna-music-instrument.webp" width="100%" alt="DNA Music Molecules in the browser: the title, the loaded sequence A C G T A C G T, a Play the molecule button, and a rotating double helix beside a signal monitor."></a>
+<a href="https://arpa-h.vercel.app/"><img loading="lazy" src="../assets/motion/dna-fault-line.gif" width="100%" alt="DNA Music Molecules playing Fault line, a study in which two versions of human beta-globin differ by one base: a playhead crosses the score, the two melodies split, and the reading switches from codons to single letters."></a>
 
 Turn biological sequences into music, change the rules of interpretation, and inspect how each note was created. Load a complete gene from NCBI or type your own strand, choose a lens (one base per note, base pairs, codons), then change a single letter and hear the difference. Every note can name the rule that produced it, and sessions export as MIDI or WAV.
 
-<sub>Captured from the public instrument on 21 October 2026. The pitches are a mapping chosen for listening, not sounds made by DNA. The source code is not public yet.</sub>
+<sub>Recorded on the public instrument on 23 December 2026, without its sound. The pitches are a mapping chosen for listening, not sounds made by DNA. The source code is not public yet.</sub>
 
 `LIVE INSTRUMENT · SOURCE NOT YET PUBLIC` · [**Play a strand →**](https://arpa-h.vercel.app/)
 

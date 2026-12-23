@@ -38,7 +38,7 @@ The 10 November 2026 review added R.A.I.N. ATLAS, refreshed Lop Nur Twin's publi
 ## The front page
 
 1. **Introduce the person.** Lead with a few warm first-person paragraphs about Christopher's art, music, curiosity, and independent research. Keep the title accessible in plain text, not just an image.
-2. **Offer a handful of real experiences.** Link directly to Vanta, the studio, Indigo People, the simulated fly viewer, and the CIRCLE workbench. Keep the invitation informal and honest about what is simulated. Under *Choose a door*, real captures follow the three numbered doors: the studio's opening view at full width, then HumanTouch and the Lop Nur Twin film side by side. Each image links to the same experience as its door, and each door's text link must still work without the images. In *Six projects to explore*, the project name links to the source and a bold, verb-first link opens something to try.
+2. **Offer a handful of real experiences.** Link directly to Vanta, the studio, Indigo People, the simulated fly viewer, and the CIRCLE workbench. Keep the invitation informal and honest about what is simulated. Under *Choose a door*, each of the five numbered doors (drive, make, edit, pilot, question) has one bold first action and one recording of someone doing it; *Or just watch* pairs the crash test with the Lop Nur Twin film. Each recording links to the same experience as its door, and each door's text must still say what to do without it. In *Six projects to explore*, the project name links to the source and a bold, verb-first link opens something to try.
 3. **Preserve the research standards.** The generated project-atlas block and ledger top-rung summary remain on the front page in optional expandable sections because the automated checks depend on their current content.
 4. **Keep the richer edition available.** `docs/profile-longform.md` preserves the previous illustrated introduction, including the cabinet banner, pinned GIFs and screenshots, detailed evidence examples, and dated claims. The original recordings remain reachable without dominating a first visit.
 5. **Link into the wider collection.** Keep the complete atlas, illustrated exhibition, evidence ledger, collaboration address, and the artist's work one click away.
@@ -102,9 +102,7 @@ The current captures were taken with headless Chromium at 1440 px and resized to
 
 | File | Source | Shows |
 | --- | --- | --- |
-| `ghostwheel-refusal.webp` | ghostwheel-one.vercel.app | A replayed command refused after a short drive |
 | `mannahatta-storm.webp` | phaseroot.vercel.app | The illustrative example after a sealed 50 mm storm |
-| `dna-music-instrument.webp` | arpa-h.vercel.app | The instrument's opening screen |
 | `drr-live-lab.webp` | dynamic-resonance-rooting.vercel.app | A planted edge recovered in the live lab |
 | `sentinel-studio.webp` | hello-goodbye-iota.vercel.app | Sentinel's opening screen |
 | `luca-synthetic-demo.webp` | luca-rho-five.vercel.app | The synthetic sample report |
@@ -113,9 +111,28 @@ The current captures were taken with headless Chromium at 1440 px and resized to
 | `nocturne-restoration-brief.webp` | `examples/restoration/report.html` at `90a98878`, opened offline | Its report on an invented district |
 | `qnp-evidence-explorer.webp` | `docs/assets/evidence-explorer.png` at `192a8a03`, cropped | The ibm_fez pilot in the offline explorer |
 | `circle-workbench.webp` | topherchris420.github.io/circle/workbench.html, 2 December 2026, 1440 × 810 | The recorded simulated session paused at 02:10 of 06:00 at 8× speed |
-| `humantouch-studio.webp` | huggingface.co/spaces/ciaochris/HumanTouch (the Space's app), 14 December 2026, 1440 × 900, cropped | The opening screen and the Rewrite tab before any edit |
-| `vanta-studio-phone.webp` | Vanta's `public/studio/opening-phone.webp` at `7d133db4`, cropped from 390 × 844 to its top 390 × 585 | The studio's phone framing, served on the front page at 600 px and narrower |
 | `echo-film-tour.webp` | lop-nur-twin.vercel.app/film/tour/, 14 December 2026, 1440 × 900, cropped to the player | The opening frame of *The World Kept the Record* |
+
+### Recordings
+
+The GIFs in `assets/motion/` show someone using the real thing. `node tools/record_loops.mjs` makes them; name one to record only that one, and `--list` names them all. It needs Playwright with Chromium, ffmpeg and gifsicle, and is never run by CI.
+
+- **What is real.** The script opens the public site, or a local copy of its source if the site turns automated browsers away (`AT=http://localhost:…`), and presses the controls a visitor would, or cuts a project's own committed recording at a pinned commit. It adds a pointer, because a headless browser does not draw one. It also makes the menu choice in Lop Nur Twin directly, because a headless browser cannot draw a native menu. Nothing is mocked or sped up. The Chord Press runs on a stepped clock, so software rendering does not slow the pen, and there is a cut while its camera walks to the press.
+- **Why GIF.** GitHub gives readers a pause button for `.gif` files and holds them still for people who ask for reduced motion. It does neither for animated WebP.
+- **Live or local.** During the 23 December session, Vercel began asking the scripted browser to pass a security check on Lop Nur Twin, Vanta and GHOSTWHEEL. The script stops when that happens. Those three loops were recorded from local copies of their public source instead.
+- **Budgets.** 2 MB for each recording and 5 MB for all of those on the front page; the check enforces both. Each should make its point in under 15 seconds.
+- **When a site changes,** record its loop again and update the date here, the alt text and the caption.
+
+| File | Source | Shows |
+| --- | --- | --- |
+| `pine-gap-mustang.gif` | satellite-vision-scape `docs/media/mustang-drive.mp4` at `69ff7428`, seconds 9.5 to 16 | The game at its own speed; a script pressed the player's keys. The cut starts after the avatar, who carries a weapon, is in the car |
+| `pine-gap-crash.gif` | satellite-vision-scape `docs/media/proving/crash.mp4` at `188e419c`, from second 5.4 | The Proving Ground's test wagon and Crash Wall, then the inspection view |
+| `chord-press.gif` | vanta's `/studio?tier=low` (its own *Light* quality setting) at `a57f2a0a`, built and run locally, 23 December 2026 | The studio's opening view, then the Chord Press drawing G3 and C4 |
+| `humantouch-keep-may.gif` | ciaochris-humantouch.hf.space/?example=may, 23 December 2026 | The sample edit: *will* turned back to *may*, then the final draft |
+| `mannahatta-one-storm.gif` | phaseroot.vercel.app, 23 December 2026 | *Change one thing* on the Queens lot: a wider rain garden, then permeable paving |
+| `lop-nur-equal-meals.gif` | lop-nur-twin's `/collision-lab#study` at `ee0f080e`, run locally, 23 December 2026 | Seed 308: 83 → 83 total meals, then 2,744 and 0 seconds inside |
+| `ghostwheel-refusal.gif` | ghostwheel at `2d61ab40`, built and run locally, 23 December 2026; the build's files have the same hashed names as the live site's | A short drive, then a replayed command refused |
+| `dna-fault-line.gif` | arpa-h.vercel.app, 23 December 2026 | *Fault line* playing through the codon lens, then the base lens; no sound |
 
 Pinned media from other repositories:
 
@@ -128,7 +145,6 @@ Pinned media from other repositories:
 | Project Ascent | `evidence/ascent-studio-preview.png`, the fictional sample home | `698e8fe8a345bf9a5522a0d8031a230775c14182` |
 | Jasmine | `docs/images/test-real-model.png`, a small local model answering from a PDF | `b66dcbdca5df8b61a1b04993910663ac24a92df3` |
 | CIRCLE | `diagrams/circle-3d-animation.gif` (concept render) and `diagrams/physiology-polygraph.png` (simulated physiology) | `774ddf8750dbe03fd207403d1b4bc428816f3967` |
-| Vanta | `public/studio/opening.webp`, the view the walkable studio opens on, and `public/studio/opening-phone.webp`, its phone framing, which `assets/captures/vanta-studio-phone.webp` crops (it replaced `docs/screenshots/studio/archive.jpg` on the front page on 14 December 2026) | `7d133db4a48d244baa6182a6f499d17a557cbbd4` |
 | Vanta | `public/work/impasto-head.webp`, Christopher's painting | `120c6c4d36356fc7a7b5ffa3fc8729d1ecc0b069` |
 | Vanta | `public/work/green-machine-cover.webp` and `public/work/pine-gap-agent-run.webp`, the album cover and still used on small screens and with reduced motion | `7c710012003edba67b9cf702d80c0a9d14d92b07` |
 | Lop Nur Twin | `docs/media/readme/gallery/live-fly.jpg` (ECHO) and `garden.jpg` (Eva), recorded 10 November 2026 | `92ee8a675f45d0fff0c8875a726370516c50010f` |
