@@ -1,3 +1,5 @@
+<div align="center">
+
 # Christopher Woodyard
 
 **Artist, musician, and independent researcher.**
@@ -5,6 +7,16 @@
 Some days my work starts in a sketchbook or recording studio. Other days it starts in a simulated world or with an experiment that didn't go as planned.
 
 I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
+
+**[Explore Vers3Dynamics](https://vers3dynamics.com/)** · [Try a project](#choose-a-door) · [Art and music](#art-and-music) · [Research evidence](#how-i-work)
+
+[![Vers3Dynamics: Make the unseen tangible. Open-source research lab. A red waveform meets a field of indigo ripples beside an etched fly.](assets/vers3dynamics-make-the-unseen-tangible-v2.webp)](https://vers3dynamics.com/)
+
+<sub>Campaign illustration inspired by <a href="https://assemblage.rocks/explore">Assemblage</a>: a waveform ties together sound, geometry, and simulated life.</sub>
+
+</div>
+
+---
 
 ## Projects Beyond Art
 
@@ -16,7 +28,7 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 ## Choose a door
 
-Choose what you came for. The first link behind each door opens in your browser, with nothing to install and no account to make. The clips are recordings of the real thing, so you can see what you’d be doing before you click.
+Choose what you came for. These five showcases open in your browser through the first link behind each door, with nothing to install and no account to make. The clips are recordings of the real thing, so you can see what you’d be doing before you click.
 
 ### 1 · Take a drive
 
@@ -111,10 +123,6 @@ In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:t
 ## An invitation to explore
 
 I want these projects to give people an extraordinary perspective on an ordinary universe. The experience begins with curiosity, becomes an experiment, and ends with a clearer pattern or a better question. **Explore → Influence → Discover → Explore Again.** Not every world is meant to be controlled; some are worth watching because they continue without us. [Read the Vers3Dynamics experience philosophy](docs/EXPERIENCE_DESIGN.md).
-
-[![Vers3Dynamics: Make the unseen tangible. Open-source research lab. A red waveform meets a field of indigo ripples beside an etched fly.](assets/vers3dynamics-make-the-unseen-tangible-v2.webp)](https://vers3dynamics.com/)
-
-<sub>Campaign illustration inspired by <a href="https://assemblage.rocks/explore">Assemblage</a>: a waveform ties together sound, geometry, and simulated life.</sub>
 
 <!--
 For the curious reader who opened the source:
