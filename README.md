@@ -2,11 +2,15 @@
 
 # Christopher Woodyard
 
-**Artist, musician, and independent researcher.**
+## What makes you curious?
 
-Some days my work starts in a sketchbook or recording studio. Other days it starts in a simulated world or with an experiment that didn't go as planned.
+What did you love doing as a child, before anyone told you what you should become?
 
-I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
+Maybe you enjoyed taking things apart, drawing imaginary worlds, making music, or asking questions nobody could answer.
+
+This little corner of the internet is a place to rediscover that feeling. Play something. Make something. Question something. See where your curiosity takes you.
+
+🌞
 
 **[Explore Vers3Dynamics](https://vers3dynamics.com/)** · [Try a project](#choose-a-door) · [Art and music](#art-and-music) · [Research evidence](#how-i-work)
 
@@ -20,7 +24,7 @@ I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.b
 
 ## Projects Beyond Art
 
-Art is where many of my projects begin. At Vers3Dynamics I ask what else the work can become: a print you can play again, an editor that leaves your last line alone, or a simulation that lets you check what a single number missed.
+An idea doesn't have to stay in the form you first imagined. A chord can become a print, a sentence can become a conversation about what you mean, and an experiment can reveal something that a single number missed. What would you make if you could cross those boundaries?
 
 **[Open the interactive Vers3Dynamics Atlas →](https://vers3dynamics-atlas.vercel.app/)** · [How this shapes the lab →](docs/EXPERIENCE_DESIGN.md#projects-beyond-art)
 
@@ -28,9 +32,11 @@ Art is where many of my projects begin. At Vers3Dynamics I ask what else the wor
 
 ## Choose a door
 
-Choose what you came for. These five showcases open in your browser through the first link behind each door, with nothing to install and no account to make. The clips are recordings of the real thing, so you can see what you’d be doing before you click.
+There's no right door to choose. Follow the question that feels like yours, or just enjoy looking around. These five showcases open in your browser through the first link behind each door, with nothing to install and no account to make. The clips are recordings of the real thing, so you can see what you’d be doing before you click.
 
 ### 1 · Take a drive
+
+*Where would you go if you had nowhere in particular you needed to be?*
 
 **[Play Pine Gap](https://geotwn.vercel.app/).** Take the white Mustang out past the domes, or race the run an AI agent recorded. Press `B` to look over the steering wheel.
 
@@ -42,6 +48,8 @@ Choose what you came for. These five showcases open in your browser through the 
 
 ### 2 · Make something
 
+*What would your favorite notes look like if you could see them?*
+
 **[Play the Chord Press](https://mitpress.vercel.app/studio).** Pick two notes in Vanta and make a print from the chord. Sound is optional.
 
 <p align="center">
@@ -50,6 +58,8 @@ Choose what you came for. These five showcases open in your browser through the 
 
 ### 3 · Try a writing tool
 
+*Which word in your own writing would you never want someone else to change?*
+
 **[Keep one word in HumanTouch](https://ciaochris-humantouch.hf.space/?example=may).** See how “may” becomes “will,” then decide what stays. No model runs for the sample. [Open HumanTouch in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315).
 
 <p align="center">
@@ -57,6 +67,8 @@ Choose what you came for. These five showcases open in your browser through the 
 </p>
 
 ### 4 · Pilot a tool
+
+*What familiar place would you love to see become greener?*
 
 **[Put a storm on a parking lot in Mannahatta](https://phaseroot.vercel.app/).** Compare a rain garden with permeable paving under the same inch of rain, then [read the Kingston field brief](https://github.com/topherchris420/cognisync-terrain-weaver/blob/main/docs/product/kingston-field-brief.pdf) to see what you’d carry to a site. If you plan or review stormwater work, [tell me what you’d check on a first site visit](mailto:christopher@vers3dynamics.com?subject=Mannahatta%20field%20brief). It’s for early screening, not a drainage design.
 
@@ -67,6 +79,8 @@ Choose what you came for. These five showcases open in your browser through the 
 <sub>Model estimates on a mapped outline. Aerial: <a href="https://creativecommons.org/licenses/by/4.0/">City of New York, 2016, CC BY 4.0</a>. Outline © OpenStreetMap contributors.</sub>
 
 ### 5 · Question a result
+
+*When did looking a little closer change what you thought you knew?*
 
 **[Compare two simulated runs in Lop Nur Twin](https://lop-nur-twin.vercel.app/collision-lab#study).** In **With all seeds · 87–90 h**, choose **Meals** and find **83 → 83** in row **308**. Both runs ended with the same number of meals. Now switch to **Seconds inside** and see what those equal totals hid.
 
@@ -83,30 +97,6 @@ Choose what you came for. These five showcases open in your browser through the 
 
 <sub>Left: [a crash test in the Proving Ground](https://geotwn.vercel.app/?chapter=san-fierro&mode=proving-ground), where the frame bends and stays bent. Right: [*The World Kept the Record*](https://lop-nur-twin.vercel.app/film/tour/), a 2 min 13 s film that tours the simulated worlds. The Pine Gap clips are cut from its own recordings, 15 and 23 December 2026. The others were recorded on 23 December 2026: Vanta and Lop Nur Twin from local copies of their source, HumanTouch and Mannahatta on their live sites, each with a pointer added so you can follow along.</sub>
 
-<a href="assets/zigzag-toast/README.md">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/zigzag-toast/still.webp">
-    <img src="assets/zigzag-toast/zigzag-toast.webp" width="720" alt="My 3D avatar in a dark wool jacket raises a glass at a crowded Paris supper table, gives a nod, and lowers it.">
-  </picture>
-</a>
-
-**To the Zigzag Idiot.** I keep taking the scenic route between art and science. At some point I built a lab on it.
-
-[About the toast and the 3D model](assets/zigzag-toast/README.md) · [Pine Gap Boogie archive](assets/pine-gap-boogie/README.md)
-
-<details>
-<summary>☿ Mercury</summary>
-
-**5w4** in the [modern Enneagram](https://www.enneagraminstitute.com/type-5/): I want to know how things work, then see what happens when I turn the answer into something you can hear or play with.
-
-**Mercurial** in [Rodney Collin’s Fourth Way typology](https://tonylutz.net/index.php/e-books/toci): an archetype for the way I carry ideas between fields. Sound becomes geometry, geometry becomes an instrument, and the instrument gives me a new question. Gurdjieff’s own enneagram was a map of processes; I take both labels here as metaphors.
-
-</details>
-
-I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
-
-In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=206b), Diotima tells Socrates that love isn't a wish to have beauty. It's a drive to bring something to birth in its presence. That's the best account I've found of how I work. When something in the world strikes me as beautiful, a pattern in sand, a birdsong, a result that refuses to behave, I don't want to keep it. I want to answer it with a song, a painting, an instrument, or an experiment. I hope the work leaves you wanting to make something too.
-
 ## Art and music
 
 <p align="center">
@@ -122,7 +112,7 @@ In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:t
 
 ## An invitation to explore
 
-I want these projects to give people an extraordinary perspective on an ordinary universe. The experience begins with curiosity, becomes an experiment, and ends with a clearer pattern or a better question. **Explore → Influence → Discover → Explore Again.** Not every world is meant to be controlled; some are worth watching because they continue without us. [Read the Vers3Dynamics experience philosophy](docs/EXPERIENCE_DESIGN.md).
+You don't have to be a scientist, artist or engineer to notice something extraordinary in an ordinary day. Try an idea, see what changes, and come away with a clearer pattern or a question of your own. **Explore → Influence → Discover → Explore Again.** Not every world is meant to be controlled; some are worth watching because they continue without us. [Read the Vers3Dynamics experience philosophy](docs/EXPERIENCE_DESIGN.md).
 
 <!--
 For the curious reader who opened the source:
@@ -199,9 +189,48 @@ These are scoped findings, not blanket endorsements of a project. Read the [evid
 
 </details>
 
+## About the maker
+
+**Artist, musician, and independent researcher.**
+
+Some days my work starts in a sketchbook or recording studio. Other days it starts in a simulated world or with an experiment that didn't go as planned.
+
+I write poetry, paint, and make music as [Indigo People](https://chriswoodyard.bandcamp.com/). I'm also the founder of [Vers3Dynamics](https://vers3dynamics.com/), my independent, open-source research lab. I explore sound, intelligent systems, biological rhythms, and a question I keep returning to: **what can the physical world teach us about the fact that we experience anything at all?**
+
+<details>
+<summary><strong>A little more about me</strong></summary>
+
+<a href="assets/zigzag-toast/README.md">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/zigzag-toast/still.webp">
+    <img src="assets/zigzag-toast/zigzag-toast.webp" width="720" alt="My 3D avatar in a dark wool jacket raises a glass at a crowded Paris supper table, gives a nod, and lowers it.">
+  </picture>
+</a>
+
+**To the Zigzag Idiot.** I keep taking the scenic route between art and science. At some point I built a lab on it.
+
+[About the toast and the 3D model](assets/zigzag-toast/README.md) · [Pine Gap Boogie archive](assets/pine-gap-boogie/README.md)
+
+<details>
+<summary>☿ Mercury</summary>
+
+**5w4** in the [modern Enneagram](https://www.enneagraminstitute.com/type-5/): I want to know how things work, then see what happens when I turn the answer into something you can hear or play with.
+
+**Mercurial** in [Rodney Collin’s Fourth Way typology](https://tonylutz.net/index.php/e-books/toci): an archetype for the way I carry ideas between fields. Sound becomes geometry, geometry becomes an instrument, and the instrument gives me a new question. Gurdjieff’s own enneagram was a map of processes; I take both labels here as metaphors.
+
+</details>
+
+I'm interested in art, science, education, the strange beauty of the natural world, and making things that invite people to wonder. I like an ambitious idea, but I care just as much about what the evidence actually says. Sometimes the most interesting result is the one that didn't work.
+
+In Plato's [*Symposium*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=206b), Diotima tells Socrates that love isn't a wish to have beauty. It's a drive to bring something to birth in its presence. That's the best account I've found of how I work. When something in the world strikes me as beautiful, a pattern in sand, a birdsong, a result that refuses to behave, I don't want to keep it. I want to answer it with a song, a painting, an instrument, or an experiment. I hope the work leaves you wanting to make something too.
+
+> I create because the alternative is unbearable: a day that occurs and is not noticed occurring.
+
+</details>
+
 ## Say hello
 
-If something catches your imagination, tell me what you tried and what surprised you. **[Write to me](mailto:christopher@vers3dynamics.com).**
+What is something you love doing but rarely make time for? What caught your imagination today? If you'd like to share, I'd love to hear what you tried, what you noticed, or what you might make next. **[Write to me](mailto:christopher@vers3dynamics.com).**
 
 Found a broken link, a page you couldn't use, or a claim that reads stronger than its evidence? **[Open an issue](https://github.com/topherchris420/topherchris420/issues/new).** The [contribution guide](CONTRIBUTING.md) says what makes a report useful. A disagreement with a published result is useful evidence.
 
@@ -209,4 +238,4 @@ To help keep the work free to explore, [support the lab](https://ko-fi.com/vers3
 
 For the longer illustrated introduction, with the original interactive exhibits, artwork, simulations, and recorded experiments, [read the full profile tour](docs/profile-longform.md).
 
-> I create because the alternative is unbearable: a day that occurs and is not noticed occurring.
+**What will you notice today?**
