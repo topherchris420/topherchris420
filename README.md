@@ -50,7 +50,7 @@ There's no right door to choose. Follow the question that feels like yours, or j
 
 *What would your favorite notes look like if you could see them?*
 
-**[Play the Chord Press](https://mitpress.vercel.app/studio).** Pick two notes in Vanta and make a print from the chord. Sound is optional.
+**[Open Vanta](https://mitpress.vercel.app/studio).** Choose **Play the Chord Press** on the opening screen, then pick two notes and make a print from the chord. Sound is optional.
 
 <p align="center">
   <a href="https://mitpress.vercel.app/studio"><img src="assets/motion/chord-press.gif" width="720" alt="Inside Vanta’s virtual studio, where my avatar reads a green book. The pointer chooses Play the Chord Press. A panel of five notes opens beside a framed print on a walnut wall. Three notes are switched off, and a brass pen redraws the print from the two that are left, G3 and C4. Enter the studio."></a>
